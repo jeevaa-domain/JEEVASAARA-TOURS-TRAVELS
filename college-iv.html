@@ -1,0 +1,311 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>College IV Tours - Jeevasaara</title>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  <style>
+    :root {
+      --primary: #2a9d8f;
+      --secondary: #264653;
+      --accent: #e9c46a;
+      --light: #f8f9fa;
+      --dark: #212529;
+      --danger: #e76f51;
+    }
+    
+    body {
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+      line-height: 1.6;
+      color: var(--dark);
+      background-color: #f5f5f5;
+      margin: 0;
+      padding: 0;
+    }
+    
+    .navbar {
+      background: linear-gradient(135deg, var(--secondary), var(--primary));
+      padding: 1rem 2rem;
+      box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+    }
+    
+    .logo {
+      color: white;
+      text-decoration: none;
+      font-weight: 600;
+      font-size: 1.2rem;
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+    }
+    
+    .logo:hover {
+      color: var(--accent);
+    }
+    
+    .section {
+      padding: 4rem 0;
+    }
+    
+    .container {
+      max-width: 1200px;
+      margin: 0 auto;
+      padding: 0 2rem;
+    }
+    
+    .section-title {
+      text-align: center;
+      font-size: 2.5rem;
+      margin-bottom: 3rem;
+      color: var(--secondary);
+      position: relative;
+    }
+    
+    .section-title::after {
+      content: '';
+      display: block;
+      width: 80px;
+      height: 4px;
+      background: var(--accent);
+      margin: 1rem auto;
+      border-radius: 2px;
+    }
+    
+    .category-title {
+      font-size: 1.8rem;
+      color: var(--primary);
+      margin-top: 3rem;
+      padding-bottom: 0.5rem;
+      border-bottom: 2px solid var(--accent);
+    }
+    
+    .iv-category {
+      background: white;
+      border-radius: 10px;
+      box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+      padding: 2rem;
+      margin-bottom: 2.5rem;
+      transition: transform 0.3s ease;
+    }
+    
+    .iv-category:hover {
+      transform: translateY(-5px);
+    }
+    
+    .iv-category h3 {
+      color: var(--secondary);
+      margin-top: 1.5rem;
+      display: flex;
+      align-items: center;
+      gap: 8px;
+    }
+    
+    .iv-category ul {
+      list-style-type: none;
+      padding: 0;
+      margin-top: 1rem;
+    }
+    
+    .iv-category li {
+      padding: 0.5rem 0;
+      display: flex;
+      align-items: center;
+      gap: 8px;
+    }
+    
+    .iv-category li::before {
+      content: '\f105';
+      font-family: 'Font Awesome 6 Free';
+      font-weight: 900;
+      color: var(--primary);
+    }
+    
+    footer {
+      background: var(--secondary);
+      color: white;
+      text-align: center;
+      padding: 3rem 0;
+      margin-top: 3rem;
+    }
+    
+    .footer-content {
+      max-width: 1200px;
+      margin: 0 auto;
+      padding: 0 2rem;
+    }
+    
+    .social-links {
+      margin-top: 1.5rem;
+    }
+    
+    .social-links a {
+      color: var(--accent);
+      margin: 0 12px;
+      font-size: 1.3rem;
+      transition: all 0.3s ease;
+    }
+    
+    .social-links a:hover {
+      color: white;
+      transform: translateY(-3px);
+    }
+    
+    .copyright {
+      margin-top: 1.5rem;
+      opacity: 0.8;
+    }
+    
+    @media (max-width: 768px) {
+      .section-title {
+        font-size: 2rem;
+      }
+      
+      .category-title {
+        font-size: 1.5rem;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Navbar -->
+  <nav class="navbar">
+    <a href="hi.html" class="logo">
+      <i class="fas fa-arrow-left"></i> Back to Home
+    </a>
+  </nav>
+
+  <!-- Main Section -->
+  <section class="section">
+    <div class="container">
+      <h1 class="section-title">College IV Tours</h1>
+
+      <!-- Engineering Section -->
+      <h2 class="category-title">1) Engineering Industrial Visit</h2>
+
+      <div class="iv-category">
+        <h3><i class="fas fa-laptop-code"></i> CSE / IT</h3>
+        <ul>
+          <li>TIDEL Park – Chennai / Coimbatore</li>
+          <li>Infosys, TCS, Wipro – Bangalore / Hyderabad</li>
+          <li>Technopark – Trivandrum</li>
+          <li>Cyber Towers & Hitech City – Hyderabad</li>
+          <li>Startups / Small IT Firms – Pondicherry, Coimbatore</li>
+        </ul>
+
+        <h3><i class="fas fa-cogs"></i> Mechanical / Mechatronics</h3>
+        <ul>
+          <li>Ashok Leyland – Hosur / Ennore</li>
+          <li>Hyundai Motors – Sriperumbudur</li>
+          <li>BHEL – Trichy / Hyderabad</li>
+          <li>BEML – Mysore</li>
+          <li>TNSTC – Karur</li>
+          <li>Chamraj Tea Factory – Coorg</li>
+        </ul>
+
+        <h3><i class="fas fa-bolt"></i> EEE / ECE</h3>
+        <ul>
+          <li>BHEL – Trichy / Hyderabad</li>
+          <li>TNEB Hydropower Plants – Mettur / Idukki</li>
+          <li>Tata Power Solar Projects – Tumkur / Hosur</li>
+          <li>ISRO – Bangalore / Mahendragiri</li>
+          <li>CPCL Electrical Divisions – Chennai</li>
+        </ul>
+
+        <h3><i class="fas fa-building"></i> Civil Engineering</h3>
+        <ul>
+          <li>L&T Construction Sites – Across metro cities</li>
+          <li>Smart City Project Office – Coimbatore, Chennai</li>
+          <li>Major Dams / Hydroelectric Projects – Idukki, Mettur</li>
+          <li>Ports – Chennai, Goa, Kochi</li>
+          <li>Cement Plants – Ariyalur, Trichy, Telangana</li>
+        </ul>
+
+        <h3><i class="fas fa-flask"></i> Chemical Engineering</h3>
+        <ul>
+          <li>CPCL – Chennai Petroleum Corporation</li>
+          <li>TNPL – Karur</li>
+          <li>Pharmaceutical Units – Hyderabad, Goa</li>
+          <li>Rubber Processing Units – Kottayam</li>
+          <li>Distilleries / Breweries – Goa (Age-restricted)</li>
+        </ul>
+
+        <h3><i class="fas fa-plane"></i> Aerospace Engineering</h3>
+        <ul>
+          <li>HAL – Bangalore</li>
+          <li>ISRO – Bangalore / Mahendragiri</li>
+          <li>Airports & ATC Visits – Chennai / Kochi (Permission-based)</li>
+        </ul>
+      </div>
+
+      <!-- Medical Section -->
+      <h2 class="category-title">2) Medical Industrial Visit</h2>
+
+      <div class="iv-category">
+        <h3><i class="fas fa-user-md"></i> MBBS / BDS / AYUSH (BAMS, BHMS, BSMS, BUMS)</h3>
+        <ul>
+          <li>Govt. Medical College Labs – Chennai, Bangalore, Trivandrum</li>
+          <li>Ayurveda Research Centers – Kerala (BAMS)</li>
+          <li>Homeopathy Clinics & Labs – Telangana (BHMS)</li>
+          <li>Siddha Clinics – Madurai / Trichy (BSMS)</li>
+          <li>Unani Clinics – Hyderabad (BUMS)</li>
+          <li>Dental College Labs – Tamil Nadu / Pondicherry</li>
+        </ul>
+
+        <h3><i class="fas fa-microscope"></i> Biomedical / Radiology / BPT / BOT</h3>
+        <ul>
+          <li>Biocon Ltd – Bangalore (Biotech R&D)</li>
+          <li>Manipal Hospitals / SRM Hospital – Training & Lab Visit</li>
+          <li>Apollo Diagnostics / Neuberg Labs – Medical Equipment Exposure</li>
+          <li>Prosthetic/Orthotic Rehab Centers – Chennai, Coimbatore</li>
+          <li>Aurobindo Pharma – Pondicherry</li>
+        </ul>
+
+        <h3><i class="fas fa-spa"></i> BNYS (Naturopathy & Yoga Science)</h3>
+        <ul>
+          <li>Yoga & Wellness Centers – Coimbatore, Vellore, Madurai</li>
+          <li>Nature Cure Hospitals / Retreats – Salem, Erode</li>
+        </ul>
+
+        <h3><i class="fas fa-procedures"></i> BSc Nursing / BMLT / BASLP / BPharm</h3>
+        <ul>
+          <li>Hospitals – Apollo, PSG, KMC, SRM (Observation Rounds)</li>
+          <li>BMLT Labs – Neuberg, Lal PathLabs (Chennai, Bangalore)</li>
+          <li>Pharmacy Production Units – Aurobindo, Verna Pharma (Goa)</li>
+          <li>Audiology & Speech Labs – Chennai / Bangalore Colleges</li>
+        </ul>
+
+        <h3><i class="fas fa-paw"></i> BVSc & AH (Veterinary)</h3>
+        <ul>
+          <li>Govt Veterinary Hospitals – Chennai, Madurai, Hyderabad</li>
+          <li>Dairy Farms & Nutrition Research – Milma (Kerala)</li>
+          <li>Veterinary Universities – TANUVAS (TN), PVNR (Telangana)</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer>
+    <div class="footer-content">
+      <div class="social-links">
+        <a href="https://www.facebook.com/JeevasaaraTourism/" target="_blank">
+          <i class="fab fa-facebook-f"></i>
+        </a>
+        <a href="https://wa.me/message/NN6JUPEZV6IXJ1" target="_blank">
+          <i class="fab fa-whatsapp"></i>
+        </a>
+        <a href="https://www.instagram.com/jeevasaara_cabss?igsh=aTNiNmlrOTAycnE4" target="_blank">
+          <i class="fab fa-instagram"></i>
+        </a>
+        <a href="https://www.youtube.com/@vjeevasaracabs9786" target="_blank">
+          <i class="fab fa-youtube"></i>
+        </a>
+      </div>
+      <p class="copyright">&copy; 2025 Jeevasaara Tours. All Rights Reserved.</p>
+    </div>
+  </footer>
+
+</body>
+</html>

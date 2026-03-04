@@ -1,0 +1,737 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Explore India - Tours & Travels</title>
+     <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="container navbar-container">
+            <a href="#" class="logo">
+    <img src="Jeevasaara Logo-01.png" alt="Jeevasaara Logo" style="height: 90px; vertical-align: middle;">
+    Jeevasaara Tours & Travels
+</a>
+
+            <div class="nav-links">
+                <a href="#" class="active" data-page="home">Home</a>
+               <a href="javascript:void(0)" onclick="document.getElementById('packageSection').scrollIntoView({behavior: 'smooth'})" data-page="packages">Packages</a>
+                 <a href="#" data-page="states">Destinations</a>
+                <a href="#" data-page="about">About Us</a>
+               <a href="#" data-page="services">Services</a>
+                <a href="#" data-page="contact">Contact</a>
+
+            </div>
+            <button class="mobile-menu-btn">
+                <i class="fas fa-bars"></i>
+            </button>
+        </div>
+    </nav>
+
+    <!-- Main Page -->
+    <div id="mainPage">
+      <!-- Header -->
+<header class="header" id="homeSection">
+    <div class="header-slider">
+        <div class="slider-container">
+            <!-- Add your background images here -->
+            <div class="slider-image" style="background-image: url('https://images.unsplash.com/photo-1526481280693-3bfa7568e0f3?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1471&q=80');"></div>
+            <div class="slider-image" style="background-image: url('https://images.unsplash.com/photo-1582977312218-f7cd8f8315c0?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1473&q=80');"></div>
+            <div class="slider-image" style="background-image: url('https://images.unsplash.com/photo-1587474260584-136574528ed5?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1470&q=80');"></div>
+            <div class="slider-image" style="background-image: url('https://images.unsplash.com/photo-1520250497591-112f2f40a3f4?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1470&q=80');"></div>
+            <div class="slider-image" style="background-image: url('https://images.unsplash.com/photo-1506929562872-bb421503ef21?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1368&q=80');"></div>
+            <div class="slider-image" style="background-image: url('https://images.unsplash.com/photo-1501785888041-af3ef285b470?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1470&q=80');"></div>
+        </div>
+    </div>
+    <div class="container">
+        <div class="header-content">
+            <h1>
+                <span class="highlight-e">E</span>ffortless Travel<br>
+                <span class="highlight-e">E</span>xceptional Service<br>
+                <span class="highlight-e">E</span>xplore India
+            </h1>
+            <p>Explore the diverse beauty, rich culture, and breathtaking landscapes of India's most beautiful destinations</p>
+            <div class="search-bar">
+                <input type="text" id="searchInput" placeholder="Search for destinations...">
+                <button id="searchBtn"><i class="fas fa-search"></i> Search</button>
+            </div>
+        </div>
+    </div>
+</header>
+        <!-- Package Section -->
+<section class="section package-section" id="packageSection">
+  <div class="container">
+    <div class="section-title">
+      <h2>Our Tour Packages</h2>
+      <p>Choose a package category to explore tailored tours</p>
+    </div>
+    <div class="services-grid">
+      <div class="service-card">
+        <div class="service-icon"><i class="fas fa-users"></i></div>
+        <h3>Family Tours</h3>
+        <p>Perfectly planned tours for families of all sizes.</p>
+        <a href="family.html" class="btn">View Details</a>
+      </div>
+      <div class="service-card">
+        <div class="service-icon"><i class="fas fa-heart"></i></div>
+        <h3>Honeymoon Tours</h3>
+        <p>Romantic getaways for newlyweds and couples.</p>
+        <a href="honeymoon.html" class="btn">View Details</a>
+      </div>
+      <div class="service-card">
+        <div class="service-icon"><i class="fas fa-praying-hands"></i></div>
+        <h3>Devotional Tours</h3>
+        <p>Pilgrimage tours to holy destinations across India.</p>
+        <a href="devotional.html" class="btn">View Details</a>
+      </div>
+      <div class="service-card">
+        <div class="service-icon"><i class="fas fa-university"></i></div>
+        <h3>College IV Tours</h3>
+        <p>Educational tours for industry visits and learning.</p>
+        <a href="college-iv.html" class="btn">View Details</a>
+      </div>
+      <div class="service-card">
+        <div class="service-icon"><i class="fas fa-bus"></i></div>
+        <h3>College Tours</h3>
+        <p>Exciting and safe tour packages for students.</p>
+        <a href="college.html" class="btn">View Details</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+
+
+        
+        <!-- States Section -->
+        <section class="section states-section" id="statesSection">
+            <div class="container">
+                <div class="section-title">
+                    <h2>Explore By States</h2>
+                    <p>Select a state to discover its districts and famous attractions</p>
+                </div>
+                
+                <div class="states-grid" id="statesGrid">
+                    <!-- State cards will be inserted here by JavaScript -->
+                </div>
+            </div>
+        </section>
+        
+        <!-- About Us Section -->
+        <section class="section about-section" id="aboutSection">
+            <div class="container">
+                <div class="section-title">
+                    <h2>About Us</h2>
+                    <p>Learn more about our travel agency and what we offer</p>
+                </div>
+                
+                <div class="about-content">
+                    <div class="about-text">
+                        <h2>Your Trusted Travel Partner</h2>
+                        <p>Jeevasaara Tourism (JST) is one of the leading Travel Agency in Tamilnadu, operating fascinating Packaged Inbound and Outbound tours by three mode of transports (Road, Rail, Flight) on fixed departure basis.  We are specialised in operating Pilgrimage Tours, Honeymoon Tours, hill station tours, college iv and tour packages.</p>
+                        <p>Jeevasaara Tourism (JST) was estabilished in 2000, Since then, it has escorted Lakhs of travellers across the GLOBAL for more than 25 years to various destination around the World.  We have been recognized as among the most talented in the travel industry, and excel in creating one-of-a-kind vacations and destination events that offer truly breathtaking experiences at an affordable cost.</p>
+                        <div class="features">
+                            <div class="feature-item">
+                                <div class="feature-icon">
+                                    <i class="fas fa-award"></i>
+                                </div>
+                                <div class="feature-content">
+                                    <h4>25+ Years Experience</h4>
+                                    <p>Trusted by thousands of happy travelers</p>
+                                </div>
+                            </div>
+                            <div class="feature-item">
+                                <div class="feature-icon">
+                                    <i class="fas fa-map-marked-alt"></i>
+                                </div>
+                                <div class="feature-content">
+                                    <h4>100+ Destinations</h4>
+                                    <p>Across all major states in India</p>
+                                </div>
+                            </div>
+                            <div class="feature-item">
+                                <div class="feature-icon">
+                                    <i class="fas fa-users"></i>
+                                </div>
+                                <div class="feature-content">
+                                    <h4>Expert Guides</h4>
+                                    <p>Local guides with in-depth knowledge</p>
+                                </div>
+                            </div>
+                            <div class="feature-item">
+                                <div class="feature-icon">
+                                    <i class="fas fa-hand-holding-heart"></i>
+                                </div>
+                                <div class="feature-content">
+                                    <h4>24/7 Support</h4>
+                                    <p>We're always here to help you</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="about-image">
+                        <img src="https://images.unsplash.com/photo-1520250497591-112f2f40a3f4?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1470&q=80" alt="Our Team">
+                    </div>
+<div class="vehicles-showcase">
+  <h3 class="section-title">Our Fleet of Vehicles</h3>
+  <div class="vehicles-slider">
+    <div class="vehicles-slide-track">
+      <div class="vehicles-slide">
+        <img src="images (1).jpeg" alt="Luxury Coach">
+      </div>
+      <div class="vehicles-slide">
+        <img src="images (2).jpeg" alt="Mini Bus">
+      </div>
+      <div class="vehicles-slide">
+        <img src="images (3).jpeg" alt="SUV">
+      </div>
+      <div class="vehicles-slide">
+        <img src="images (4).jpeg" alt="Tempo Traveller">
+      </div>
+
+      <!-- ✅ Duplicate slides for smooth loop -->
+      <div class="vehicles-slide">
+        <img src="💥 SHOOTER 🚀 _._._sivasakthi_tours_madurai _._._photoshoot _photo _photographer _instalove _instafashion _trending _trendingsongs _trendingreels(HEIC).heic" alt="Luxury Coach">
+      </div>
+      <div class="vehicles-slide">
+        <img src="MADURAI_.❤️_🔥💥🔥____sivasakthi_tours_madurai___trendingsounds __photoshoot __photoshooting __maduraiphotography __maduraikaran __madurainzzzz🐨.jpg" alt="Mini Bus">
+      </div>
+      <div class="vehicles-slide">
+        <!-- <img src="" alt="SUV"> -->
+      </div>
+      <div class="vehicles-slide">
+        <!-- <img src="" alt="Tempo Traveller"> -->
+      </div>
+    </div>
+  </div>
+</div>
+
+
+                </div>
+            </div>
+        </section>
+        
+        <!-- Services Section -->
+        <section class="section services-section" id="servicesSection">
+            <div class="container">
+                <div class="section-title">
+                    <h2>Our Services</h2>
+                    <p>We offer comprehensive travel services to make your journey memorable</p>
+                </div>
+                
+                <div class="services-grid">
+                    <div class="service-card">
+                        <div class="service-icon">
+                            <i class="fas fa-route"></i>
+                        </div>
+                        <h3>Customized Tours</h3>
+                        <p>Tailor-made itineraries designed specifically for your interests and preferences.</p>
+                    </div>
+                    
+                    <div class="service-card">
+                        <div class="service-icon">
+                            <i class="fas fa-hotel"></i>
+                        </div>
+                        <h3>Hotel Bookings</h3>
+                        <p>Best deals on hotels ranging from budget to luxury accommodations.</p>
+                    </div>
+                    
+                    <div class="service-card">
+                        <div class="service-icon">
+                            <i class="fas fa-plane"></i>
+                        </div>
+                        <h3>Transportation</h3>
+                        <p>Air, train and private vehicle bookings for seamless travel.</p>
+                    </div>
+                    
+                    <div class="service-card">
+                        <div class="service-icon">
+                            <i class="fas fa-umbrella-beach"></i>
+                        </div>
+                        <h3>Holiday Packages</h3>
+                        <p>All-inclusive packages for stress-free vacation planning.</p>
+                    </div>
+                    
+                    <div class="service-card">
+                        <div class="service-icon">
+                            <i class="fas fa-hiking"></i>
+                        </div>
+                        <h3>Adventure Tours</h3>
+                        <p>Thrilling adventure activities for adrenaline junkies.</p>
+                    </div>
+                    
+                    <div class="service-card">
+                        <div class="service-icon">
+                            <i class="fas fa-spa"></i>
+                        </div>
+                        <h3>Wellness Retreats</h3>
+                        <p>Rejuvenating Ayurvedic and wellness retreats across India.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+        
+        <!-- Testimonials Section -->
+        <section class="section testimonials-section">
+            <div class="container">
+                <div class="section-title">
+                    <h2>What Our Travelers Say</h2>
+                    <p>Hear from our satisfied customers about their experiences</p>
+                </div>
+                
+                <div class="testimonials-slider">
+                    <div class="testimonial-card">
+                        <div class="testimonial-content">
+                            <p>Explore India planned the perfect 2-week trip through Rajasthan for us. Every detail was taken care of, from the beautiful heritage hotels to the knowledgeable local guides. We especially loved the desert safari in Jaisalmer!</p>
+                        </div>
+                        <div class="testimonial-author">
+                            <div class="author-avatar">
+                                <img src="https://randomuser.me/api/portraits/women/32.jpg" alt="Sarah Johnson">
+                            </div>
+                            <div class="author-info">
+                                <h4>Sarah Johnson</h4>
+                                <p>New York, USA</p>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="testimonial-card">
+                        <div class="testimonial-content">
+                            <p>Our family trip to Kerala was magical thanks to Explore India. The houseboat experience in Alleppey and the tea plantations in Munnar were highlights. The team was always available to help with any requests during our trip.</p>
+                        </div>
+                        <div class="testimonial-author">
+                            <div class="author-avatar">
+                                <img src="https://randomuser.me/api/portraits/men/45.jpg" alt="Michael Chen">
+                            </div>
+                            <div class="author-info">
+                                <h4>Michael Chen</h4>
+                                <p>Toronto, Canada</p>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="testimonial-card">
+                        <div class="testimonial-content">
+                            <p>As a solo female traveler, I felt completely safe and well taken care of during my spiritual journey through Varanasi and Rishikesh. Explore India's female guide in Varanasi was exceptionally knowledgeable.</p>
+                        </div>
+                        <div class="testimonial-author">
+                            <div class="author-avatar">
+                                <img src="https://randomuser.me/api/portraits/women/68.jpg" alt="Emma Rodriguez">
+                            </div>
+                            <div class="author-info">
+                                <h4>Emma Rodriguez</h4>
+                                <p>Madrid, Spain</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+        
+        <!-- Contact Section -->
+        <section class="section contact-section" id="contactSection">
+            <div class="container">
+                <div class="section-title">
+                    <h2>Contact Us</h2>
+                    <p>Get in touch with our travel experts to plan your dream vacation</p>
+                </div>
+                
+                <div class="contact-container">
+                    <div class="contact-info">
+                        <h3>Let's Talk About Your Next Trip</h3>
+                        <p>Have questions about our tours or need help planning your itinerary? Our travel consultants are here to help you create unforgettable travel experiences.</p>
+                        
+                        <div class="contact-details">
+                            <div class="contact-item">
+                                <div class="contact-icon">
+                                    <i class="fas fa-map-marker-alt"></i>
+                                </div>
+                                <div class="contact-text">
+                                    <h4>Our Office</h4>
+                                    <p>S. VINAYAGAMOORTHY 1/190 , APR Sri perumal Nagar Base3 , OTHAKADAI , MADURAI, TAMILNADU, INDIA - 625107</p>
+                                </div>
+                            </div>
+                            
+                            <div class="contact-item">
+                                <div class="contact-icon">
+                                    <i class="fas fa-phone-alt"></i>
+                                </div>
+                                <div class="contact-text">
+                                    <h4>Call Us</h4>
+                                    <p><a href="tel:+919876543210">+91 95666 99198 , +91 90422 73941 ,+91 86376 44389.</a></p>
+                                </div>
+                            </div>
+                            
+                            <div class="contact-item">
+                                <div class="contact-icon">
+                                    <i class="fas fa-envelope"></i>
+                                </div>
+                                <div class="contact-text">
+                                    <h4>Email Us</h4>
+                                    <p><a href="mailto:info@exploreindia.com">info@exploreindia.com</a></p>
+                                </div>
+                            </div>
+                        </div>
+                        
+                        <h3>Follow Us</h3>
+                        <div class="social-links">
+                            <a href="#"><i class="fab fa-facebook-f"></i></a>
+                            <a href="#"><i class="fab fa-twitter"></i></a>
+                            <a href="#"><i class="fab fa-instagram"></i></a>
+                            <a href="#"><i class="fab fa-youtube"></i></a>
+                            <a href="#"><i class="fab fa-pinterest"></i></a>
+                        </div>
+                    </div>
+                    
+                    <div class="contact-form">
+                        <form id="contactForm">
+                            <div class="form-group">
+                                <label for="name">Your Name</label>
+                                <input type="text" id="name" name="name" required>
+                            </div>
+                            
+                            <div class="form-group">
+                                <label for="email">Email Address</label>
+                                <input type="email" id="email" name="email" required>
+                            </div>
+                            
+                            <div class="form-group">
+                                <label for="phone">Phone Number</label>
+                                <input type="tel" id="phone" name="phone">
+                            </div>
+                            
+                            <div class="form-group">
+                                <label for="subject">Subject</label>
+                                <input type="text" id="subject" name="subject" required>
+                            </div>
+                            
+                            <div class="form-group">
+                                <label for="message">Your Message</label>
+                                <textarea id="message" name="message" required></textarea>
+                            </div>
+                            
+                            <button type="submit" class="btn">
+                                <i class="fas fa-paper-plane"></i> Send Message
+                            </button>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </section>
+        
+        <!-- Districts Modal -->
+        <div class="modal" id="districtsModal">
+            <div class="modal-content">
+                <button class="close-modal" id="closeModal">&times;</button>
+                <div class="modal-header">
+                    <h2 id="modalStateName">State Name</h2>
+                    <p>Explore the beautiful districts of this state</p>
+                </div>
+                <div class="districts-grid" id="districtsGrid">
+                    <!-- District cards will be inserted here by JavaScript -->
+                </div>
+            </div>
+        </div>
+        
+        <!-- Footer -->
+        <footer>
+            <div class="container">
+                <div class="footer-content">
+                    <div class="footer-column">
+                        <h3>Explore India</h3>
+                        <p>Your perfect travel companion for discovering India's hidden gems and popular destinations.</p>
+                        <div class="social-links">
+    <a href="https://www.facebook.com/JeevasaaraTourism/" target="_blank"><i class="fab fa-facebook-f"></i></a>
+    <a href="https://wa.me/message/NN6JUPEZV6IXJ1" target="_blank"><i class="fab fa-whatsapp"></i></a>
+    <a href="https://www.instagram.com/jeevasaara_cabss?igsh=aTNiNmlrOTAycnE4" target="_blank"><i class="fab fa-instagram"></i></a>
+    <a href="https://www.youtube.com/@vjeevasaracabs9786" target="_blank"><i class="fab fa-youtube"></i></a>
+</div>
+                    </div>
+                    <div class="footer-column">
+                        <h3>Quick Links</h3>
+                       <ul class="footer-links">
+    <li><a href="#homeSection" data-page="home"><i class="fas fa-chevron-right"></i> Home</a></li>
+    <li><a href="#packageSection" data-page="packages"><i class="fas fa-chevron-right"></i> Packages</a></li>
+    <li><a href="#aboutSection" data-page="about"><i class="fas fa-chevron-right"></i> About Us</a></li>
+    <li><a href="#statesSection" data-page="states"><i class="fas fa-chevron-right"></i> Destinations</a></li>
+    <li><a href="#servicesSection" data-page="services"><i class="fas fa-chevron-right"></i> Services</a></li>
+</ul>
+                    </div>
+                  
+                    <div class="footer-column">
+                        <h3>Contact Info</h3>
+                        <p><i class="fas fa-map-marker-alt"></i>S. VINAYAGAMOORTHY 1/190 , APR Sri perumal Nagar Base3 , OTHAKADAI , MADURAI, TAMILNADU, INDIA - 625107</p>
+                        <p><i class="fas fa-phone"></i> +91 95666 99198 ,+91 90422 73941 ,+91 86376 44389. </p>
+                        <p><i class="fas fa-envelope"></i> info@exploreindia.com</p>
+                    </div>
+                </div>
+                <div class="footer-bottom">
+                    <p class="copyright">&copy; 2023 Explore India. All rights reserved.</p>
+                </div>
+            </div>
+        </footer>
+    </div>
+    
+    <!-- District Details Page -->
+    <div id="districtPage" class="district-details">
+        <div class="container">
+            <a href="#" class="back-btn" id="backBtn">
+                <i class="fas fa-arrow-left"></i> Back to States
+            </a>
+            
+            <div class="district-header">
+                <img id="districtHeaderImage" src="" alt="District">
+                <div class="district-header-content">
+                    <h1 id="districtName">District Name</h1>
+                    <p id="districtTagline">Explore the beautiful attractions of this district</p>
+                </div>
+            </div>
+            
+            <div class="district-info">
+                <div class="district-about">
+                    <h2>About <span id="districtNameAbout"></span></h2>
+                    <p id="districtDescription">Loading description...</p>
+                    <p>This beautiful district offers a perfect blend of natural beauty, cultural heritage, and modern amenities. Whether you're looking for adventure, relaxation, or cultural experiences, this district has something for everyone.</p>
+                </div>
+                
+                <div class="district-highlights">
+                    <h3><i class="fas fa-star"></i> Key Highlights</h3>
+                    <div class="highlight-item">
+                        <div class="highlight-icon">
+                            <i class="fas fa-calendar-alt"></i>
+                        </div>
+                        <div class="highlight-content">
+                            <h4>Best Time to Visit</h4>
+                            <p id="bestTime">October to March</p>
+                        </div>
+                    </div>
+                    <div class="highlight-item">
+                        <div class="highlight-icon">
+                            <i class="fas fa-utensils"></i>
+                        </div>
+                        <div class="highlight-content">
+                            <h4>Famous For</h4>
+                            <p id="famousFor">Local cuisine, historical sites</p>
+                        </div>
+                    </div>
+                    <div class="highlight-item">
+                        <div class="highlight-icon">
+                            <i class="fas fa-language"></i>
+                        </div>
+                        <div class="highlight-content">
+                            <h4>Languages</h4>
+                            <p id="languages">Local language, Hindi, English</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="attractions-section">
+                <h2>Top Attractions</h2>
+                <div class="attractions-grid" id="attractionsGrid">
+                    <!-- Attraction cards will be inserted here by JavaScript -->
+                </div>
+            </div>
+            
+            <div class="gallery-section">
+                <h2>Gallery</h2>
+                <div class="gallery-grid" id="galleryGrid">
+                    <!-- Gallery images will be inserted here by JavaScript -->
+                </div>
+            </div>
+            
+            <div class="how-to-reach">
+                <h2>How to Reach</h2>
+                <div class="transport-options">
+                    <div class="transport-card">
+                        <h4><i class="fas fa-plane"></i> By Air</h4>
+                        <p>The nearest airport is <span id="airport">City Airport</span>, located about <span id="airportDistance">30 km</span> from the main city.</p>
+                    </div>
+                    <div class="transport-card">
+                        <h4><i class="fas fa-train"></i> By Train</h4>
+                        <p>The district is well connected by rail with <span id="railwayStations">3 major railway stations</span> serving the area.</p>
+                    </div>
+                    <div class="transport-card">
+                        <h4><i class="fas fa-bus"></i> By Road</h4>
+                        <p>Excellent road connectivity with state and national highways passing through the district.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+        
+        <footer>
+            <div class="container">
+                <div class="footer-content">
+                    <div class="footer-column">
+                        <h3>Explore India</h3>
+                        <p>Your perfect travel companion for discovering India's hidden gems and popular destinations.</p>
+                        <div class="social-links">
+                            <a href="#"><i class="fab fa-facebook-f"></i></a>
+                            <a href="#"><i class="fab fa-twitter"></i></a>
+                            <a href="#"><i class="fab fa-instagram"></i></a>
+                            <a href="#"><i class="fab fa-youtube"></i></a>
+                        </div>
+                    </div>
+                    <div class="footer-column">
+                        <h3>Quick Links</h3>
+                        <ul class="footer-links">
+                            <li><a href="#" data-page="home"><i class="fas fa-chevron-right"></i> Home</a></li>
+                            <li><a href="#" data-page="about"><i class="fas fa-chevron-right"></i> About Us</a></li>
+                            <li><a href="#" data-page="states"><i class="fas fa-chevron-right"></i> Destinations</a></li>
+                            <li><a href="#" data-page="services"><i class="fas fa-chevron-right"></i> Services</a></li>
+                        </ul>
+                    </div>
+                    <div class="footer-column">
+                        <h3>Support</h3>
+                        <ul class="footer-links">
+                            <li><a href="#"><i class="fas fa-chevron-right"></i> FAQ</a></li>
+                            <li><a href="#" data-page="contact"><i class="fas fa-chevron-right"></i> Contact Us</a></li>
+                            <li><a href="#"><i class="fas fa-chevron-right"></i> Privacy Policy</a></li>
+                            <li><a href="#"><i class="fas fa-chevron-right"></i> Terms & Conditions</a></li>
+                        </ul>
+                    </div>
+                    <div class="footer-column">
+                        <h3>Contact Info</h3>
+                        <p><i class="fas fa-map-marker-alt"></i> 123 Travel Street, Mumbai, India</p>
+                        <p><i class="fas fa-phone"></i> +91 9876543210</p>
+                        <p><i class="fas fa-envelope"></i> info@exploreindia.com</p>
+                    </div>
+                </div>
+                <div class="footer-bottom">
+                    <p class="copyright">&copy; 2023 Explore India. All rights reserved.</p>
+                </div>
+            </div>
+        </footer>
+    </div>
+    
+    <!-- Search Results Page -->
+    <div id="searchResults" class="search-results">
+        <div class="container">
+            <a href="#" class="back-btn" id="backFromSearchBtn">
+                <i class="fas fa-arrow-left"></i> Back to Home
+            </a>
+            
+            <div class="search-results-container">
+                <h2>Search Results for "<span id="searchQuery"></span>"</h2>
+                
+                <div class="search-results-grid" id="searchResultsGrid">
+                    <!-- Search results will be inserted here by JavaScript -->
+                </div>
+                
+                <div class="no-results" id="noResults" style="display: none;">
+                    <i class="fas fa-search"></i>
+                    <h3>No Results Found</h3>
+                    <p>We couldn't find any destinations matching your search. Please try a different search term.</p>
+                    <a href="#" class="btn" id="exploreAllBtn">
+                        <i class="fas fa-compass"></i> Explore All Destinations
+                    </a>
+                </div>
+            </div>
+        </div>
+        
+        <footer>
+            <div class="container">
+                <div class="footer-content">
+                    <div class="footer-column">
+                        <h3>Explore India</h3>
+                        <p>Your perfect travel companion for discovering India's hidden gems and popular destinations.</p>
+                        <div class="social-links">
+                            <a href="#"><i class="fab fa-facebook-f"></i></a>
+                            <a href="#"><i class="fab fa-twitter"></i></a>
+                            <a href="#"><i class="fab fa-instagram"></i></a>
+                            <a href="#"><i class="fab fa-youtube"></i></a>
+                        </div>
+                    </div>
+                    <div class="footer-column">
+                        <h3>Quick Links</h3>
+                        <ul class="footer-links">
+                            <li><a href="#" data-page="home"><i class="fas fa-chevron-right"></i> Home</a></li>
+                            <li><a href="#" data-page="about"><i class="fas fa-chevron-right"></i> About Us</a></li>
+                            <li><a href="#" data-page="states"><i class="fas fa-chevron-right"></i> Destinations</a></li>
+                            <li><a href="#" data-page="services"><i class="fas fa-chevron-right"></i> Services</a></li>
+                        </ul>
+                    </div>
+                    <div class="footer-column">
+                        <h3>Support</h3>
+                        <ul class="footer-links">
+                            <li><a href="#"><i class="fas fa-chevron-right"></i> FAQ</a></li>
+                            <li><a href="#" data-page="contact"><i class="fas fa-chevron-right"></i> Contact Us</a></li>
+                            <li><a href="#"><i class="fas fa-chevron-right"></i> Privacy Policy</a></li>
+                            <li><a href="#"><i class="fas fa-chevron-right"></i> Terms & Conditions</a></li>
+                        </ul>
+                    </div>
+                    <div class="footer-column">
+                        <h3>Contact Info</h3>
+                        <p><i class="fas fa-map-marker-alt"></i> 123 Travel Street, Mumbai, India</p>
+                        <p><i class="fas fa-phone"></i> +91 9876543210</p>
+                        <p><i class="fas fa-envelope"></i> info@exploreindia.com</p>
+                    </div>
+                </div>
+                <div class="footer-bottom">
+                    <p class="copyright">&copy; 2023 Explore India. All rights reserved.</p>
+                </div>
+            </div>
+        </footer>
+    </div>
+     <script src="script.js"></script>
+
+     <!-- Package Details Modal -->
+<div class="modal" id="packageModal">
+    <div class="modal-content">
+        <button class="close-modal" onclick="closePackageModal()">&times;</button>
+        <div class="modal-header">
+            <h2 id="packageTitle">Package Title</h2>
+        </div>
+        <div class="modal-body" id="packageDescription">
+            <!-- Package content will be loaded here -->
+        </div>
+    </div>
+</div>
+<!-- WhatsApp Floating Button -->
+<div class="whatsapp-float">
+    <a href="https://wa.me/919566699198" target="_blank" rel="noopener noreferrer">
+        <i class="fab fa-whatsapp"></i>
+    </a>
+</div>
+
+<style>
+    /* WhatsApp Floating Button Styles */
+    .whatsapp-float {
+        position: fixed;
+        bottom: 30px;
+        right: 30px;
+        z-index: 1000;
+    }
+    
+    .whatsapp-float a {
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        width: 60px;
+        height: 60px;
+        background-color: #25D366;
+        color: white;
+        border-radius: 50%;
+        text-align: center;
+        box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+        transition: all 0.3s ease;
+    }
+    
+    .whatsapp-float a:hover {
+        background-color: #128C7E;
+        transform: scale(1.1);
+    }
+    
+    .whatsapp-float i {
+        font-size: 30px;
+    }
+</style>
+   
+</body>
+</html>

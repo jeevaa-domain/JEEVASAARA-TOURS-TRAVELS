@@ -1,0 +1,913 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Honeymoon Packages - Jeevasaara</title>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  <style>
+    :root {
+      --primary: #2a9d8f;
+      --secondary: #264653;
+      --accent: #e9c46a;
+      --light: #f8f9fa;
+      --dark: #212529;
+      --danger: #e76f51;
+    }
+    
+    body {
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+      line-height: 1.6;
+      color: var(--dark);
+      background-color: #f5f5f5;
+      margin: 0;
+      padding: 0;
+    }
+    
+    .navbar {
+      background: linear-gradient(135deg, var(--secondary), var(--primary));
+      padding: 1rem 2rem;
+      box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+    }
+    
+    .logo {
+      color: white;
+      text-decoration: none;
+      font-weight: 600;
+      font-size: 1.2rem;
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+    }
+    
+    .logo:hover {
+      color: var(--accent);
+    }
+    
+    .section {
+      padding: 4rem 0;
+    }
+    
+    .container {
+      max-width: 1200px;
+      margin: 0 auto;
+      padding: 0 2rem;
+    }
+    
+    .section-title {
+      text-align: center;
+      font-size: 2.5rem;
+      margin-bottom: 3rem;
+      color: var(--secondary);
+      position: relative;
+    }
+    
+    .section-title::after {
+      content: '';
+      display: block;
+      width: 80px;
+      height: 4px;
+      background: var(--accent);
+      margin: 1rem auto;
+      border-radius: 2px;
+    }
+    
+    .package-card {
+      background: white;
+      border-radius: 10px;
+      box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+      overflow: hidden;
+      margin-bottom: 2.5rem;
+      transition: transform 0.3s ease;
+    }
+    
+    .package-card:hover {
+      transform: translateY(-5px);
+    }
+    
+    .package-header {
+      background: linear-gradient(135deg, var(--primary), var(--secondary));
+      color: white;
+      padding: 1.5rem;
+    }
+    
+    .package-title {
+      margin: 0;
+      font-size: 1.8rem;
+    }
+    
+    .package-location {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      margin-top: 0.5rem;
+      opacity: 0.9;
+    }
+    
+    .package-body {
+      padding: 2rem;
+    }
+    
+    .day-plan {
+      margin-bottom: 1.5rem;
+    }
+    
+    .day-title {
+      color: var(--primary);
+      font-weight: 600;
+      margin-bottom: 0.5rem;
+      display: flex;
+      align-items: center;
+      gap: 8px;
+    }
+    
+    .inclusion-section {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 2rem;
+      margin-top: 2rem;
+    }
+    
+    .inclusion-box {
+      flex: 1;
+      min-width: 250px;
+      background: var(--light);
+      padding: 1.5rem;
+      border-radius: 8px;
+    }
+    
+    .inclusion-title {
+      color: var(--secondary);
+      margin-top: 0;
+      padding-bottom: 0.5rem;
+      border-bottom: 2px solid var(--accent);
+    }
+    
+    .inclusion-list {
+      list-style-type: none;
+      padding: 0;
+    }
+    
+    .inclusion-list li {
+      padding: 0.5rem 0;
+      display: flex;
+      align-items: center;
+      gap: 8px;
+    }
+    
+    .inclusion-list li::before {
+      content: '\f00c';
+      font-family: 'Font Awesome 6 Free';
+      font-weight: 900;
+      color: var(--primary);
+    }
+    
+    .exclusion-list li::before {
+      content: '\f00d';
+      color: var(--danger);
+    }
+    
+    .special-notes {
+      background-color: #fff8e1;
+      padding: 1rem;
+      border-left: 4px solid var(--accent);
+      margin-top: 1.5rem;
+      border-radius: 0 4px 4px 0;
+    }
+    
+    footer {
+      background: var(--secondary);
+      color: white;
+      text-align: center;
+      padding: 3rem 0;
+      margin-top: 3rem;
+    }
+    
+    .footer-content {
+      max-width: 1200px;
+      margin: 0 auto;
+      padding: 0 2rem;
+    }
+    
+    .social-links {
+      margin-top: 1.5rem;
+    }
+    
+    .social-links a {
+      color: var(--accent);
+      margin: 0 12px;
+      font-size: 1.3rem;
+      transition: all 0.3s ease;
+    }
+    
+    .social-links a:hover {
+      color: white;
+      transform: translateY(-3px);
+    }
+    
+    .copyright {
+      margin-top: 1.5rem;
+      opacity: 0.8;
+    }
+    
+    @media (max-width: 768px) {
+      .section-title {
+        font-size: 2rem;
+      }
+      
+      .inclusion-section {
+        flex-direction: column;
+      }
+      
+      .package-title {
+        font-size: 1.5rem;
+      }
+    }
+  </style>
+</head>
+<body>
+  <nav class="navbar">
+    <a href="hi.html" class="logo">
+      <i class="fas fa-arrow-left"></i> Back to Home
+    </a>
+  </nav>
+
+  <section class="section">
+    <div class="container">
+      <h1 class="section-title">Honeymoon Packages</h1>
+
+      <!-- 2 Days Packages -->
+      <h2 class="section-title" style="margin-top: 2rem; font-size: 2rem;">2 Days Packages</h2>
+
+      <!-- KODAIKANAL - JST packages (1) -->
+      <div class="package-card">
+        <div class="package-header">
+          <h2 class="package-title">Romantic Kodaikanal Getaway</h2>
+          <div class="package-location">
+            <i class="fas fa-map-marker-alt"></i>
+            <span>KODAIKANAL - JST packages (1)</span>
+          </div>
+        </div>
+        
+        <div class="package-body">
+          <div class="day-plan">
+            <h3 class="day-title">
+              <i class="far fa-sun"></i> DAY 1
+            </h3>
+            <p>Departure from your location, After Arriving of kodaikanal Afternoon visit – Kurinji andavar temple – Chettiar Park & Kodaikanal lake, (Night stay).</p>
+          </div>
+          
+          <div class="day-plan">
+            <h3 class="day-title">
+              <i class="far fa-sun"></i> DAY 2
+            </h3>
+            <p>After breakfast – Visit cokerswalk, Bryant park, Moyer point, Pine forest, Pillar rock, Silver valley, Silver cascade and end of your destination, Back to your location.</p>
+          </div>
+          
+          <div class="inclusion-section">
+            <div class="inclusion-box">
+              <h4 class="inclusion-title">Package Inclusions</h4>
+              <ul class="inclusion-list">
+                <li>All transfer vehicles</li>
+                <li>Accommodation on Twin sharing basis</li>
+                <li>Breakfast and dinner</li>
+                <li>Driver allowance, Parking, Toll, Permit charges</li>
+              </ul>
+            </div>
+            
+            <div class="inclusion-box">
+              <h4 class="inclusion-title">Package Exclusions</h4>
+              <ul class="inclusion-list exclusion-list">
+                <li>Any Meals other than mentioned in cost include</li>
+                <li>Entrance Fees and monuments etc.</li>
+                <li>Personal expenses of clients or any other expenses incurred beyond our control such as bad weather, Road closure, Landslides, Political disturbances, etc.</li>
+              </ul>
+            </div>
+          </div>
+          
+          <div class="special-notes">
+            <p><strong>Special Note:</strong> Tour time will be changed depends upon the arrival time</p>
+          </div>
+        </div>
+      </div>
+
+      <!-- ALAPPUZHA - JST (2) -->
+      <div class="package-card">
+        <div class="package-header">
+          <h2 class="package-title">Backwaters Romance</h2>
+          <div class="package-location">
+            <i class="fas fa-map-marker-alt"></i>
+            <span>ALAPPUZHA - JST (2)</span>
+          </div>
+        </div>
+        
+        <div class="package-body">
+          <div class="day-plan">
+            <h3 class="day-title">
+              <i class="far fa-sun"></i> DAY 1
+            </h3>
+            <p>Departure from your location, Arrival and Checkin Boat house and travel boat (stay at Boat).</p>
+          </div>
+          
+          <div class="day-plan">
+            <h3 class="day-title">
+              <i class="far fa-sun"></i> DAY 2
+            </h3>
+            <p>Morning Check out Boat and visit alappuzha and drop at your end of destination.</p>
+          </div>
+          
+          <div class="inclusion-section">
+            <div class="inclusion-box">
+              <h4 class="inclusion-title">Package Inclusions</h4>
+              <ul class="inclusion-list">
+                <li>All transfer vehicles</li>
+                <li>Accommodation on Twin sharing basis</li>
+                <li>Breakfast and dinner</li>
+                <li>Driver allowance, Parking, Toll, Permit charges</li>
+              </ul>
+            </div>
+            
+            <div class="inclusion-box">
+              <h4 class="inclusion-title">Package Exclusions</h4>
+              <ul class="inclusion-list exclusion-list">
+                <li>Any Meals other than mentioned in cost include</li>
+                <li>Entrance Fees and monuments etc.</li>
+                <li>Personal expenses of clients or any other expenses incurred beyond our control such as bad weather, Road closure, Landslides, Political disturbances, etc.</li>
+              </ul>
+            </div>
+          </div>
+          
+          <div class="special-notes">
+            <p><strong>Special Note:</strong> Tour time will be changed depends upon the arrival time</p>
+          </div>
+        </div>
+      </div>
+
+      <!-- OOTY & CONOOR - JST (3) -->
+      <div class="package-card">
+        <div class="package-header">
+          <h2 class="package-title">Hill Station Romance</h2>
+          <div class="package-location">
+            <i class="fas fa-map-marker-alt"></i>
+            <span>OOTY & CONOOR - JST (3)</span>
+          </div>
+        </div>
+        
+        <div class="package-body">
+          <div class="day-plan">
+            <h3 class="day-title">
+              <i class="far fa-sun"></i> DAY 1
+            </h3>
+            <p>Departure from your location, Arrival & Transfer to Hotel – Refresh and travel to coonoor – Vist Ketty valley, MRC, Tea estate, Simspar, Lambs rock, Dolphins Nose, Catherine waterfalls view, Tea factory and back to Ooty Hotel Check in and stay.</p>
+          </div>
+          
+          <div class="day-plan">
+            <h3 class="day-title">
+              <i class="far fa-sun"></i> DAY 2
+            </h3>
+            <p>After breakfast – Dotabetta, Botanical Garden and Lake drop at your end of destination.</p>
+          </div>
+          
+          <div class="inclusion-section">
+            <div class="inclusion-box">
+              <h4 class="inclusion-title">Package Inclusions</h4>
+              <ul class="inclusion-list">
+                <li>All transfer vehicles</li>
+                <li>Accommodation on Twin sharing basis</li>
+                <li>Breakfast and dinner</li>
+                <li>Driver allowance, Parking, Toll, Permit charges</li>
+              </ul>
+            </div>
+            
+            <div class="inclusion-box">
+              <h4 class="inclusion-title">Package Exclusions</h4>
+              <ul class="inclusion-list exclusion-list">
+                <li>Any Meals other than mentioned in cost include</li>
+                <li>Entrance Fees and monuments etc.</li>
+                <li>Personal expenses of clients or any other expenses incurred beyond our control such as bad weather, Road closure, Landslides, Political disturbances, etc.</li>
+              </ul>
+            </div>
+          </div>
+          
+          <div class="special-notes">
+            <p><strong>Special Note:</strong> Tour time will be changed depends upon the arrival time</p>
+          </div>
+        </div>
+      </div>
+
+      <!-- COCHIN & ATHIRAPPALLY - JST (4) -->
+      <div class="package-card">
+        <div class="package-header">
+          <h2 class="package-title">Coastal & Waterfall Romance</h2>
+          <div class="package-location">
+            <i class="fas fa-map-marker-alt"></i>
+            <span>COCHIN & ATHIRAPPALLY - JST (4)</span>
+          </div>
+        </div>
+        
+        <div class="package-body">
+          <div class="day-plan">
+            <h3 class="day-title">
+              <i class="far fa-sun"></i> DAY 1
+            </h3>
+            <p>Departure from your location, Refresh and Visit Sightseeing places like Cochin boating, Francis Xavier church, Vasco Da Gama square, Chinese Fishnet, Jewish synagogue, Dutch palace, Harbor view, Arabian sea view, bolgatty island view and Hotel check in (stay).</p>
+          </div>
+          
+          <div class="day-plan">
+            <h3 class="day-title">
+              <i class="far fa-sun"></i> DAY 2
+            </h3>
+            <p>After breakfast – Visit Athirapally waterfalls, wallachar waterfalls, holy land church. Drop at your end of destination.</p>
+          </div>
+          
+          <div class="inclusion-section">
+            <div class="inclusion-box">
+              <h4 class="inclusion-title">Package Inclusions</h4>
+              <ul class="inclusion-list">
+                <li>All transfer vehicles</li>
+                <li>Accommodation on Twin sharing basis</li>
+                <li>Breakfast and dinner</li>
+                <li>Driver allowance, Parking, Toll, Permit charges</li>
+              </ul>
+            </div>
+            
+            <div class="inclusion-box">
+              <h4 class="inclusion-title">Package Exclusions</h4>
+              <ul class="inclusion-list exclusion-list">
+                <li>Any Meals other than mentioned in cost include</li>
+                <li>Entrance Fees and monuments etc.</li>
+                <li>Personal expenses of clients or any other expenses incurred beyond our control such as bad weather, Road closure, Landslides, Political disturbances, etc.</li>
+              </ul>
+            </div>
+          </div>
+          
+          <div class="special-notes">
+            <p><strong>Special Note:</strong> Tour time will be changed depends upon the arrival time</p>
+          </div>
+        </div>
+      </div>
+
+      <!-- COCHIN & WONDERLA - JST (5) -->
+      <div class="package-card">
+        <div class="package-header">
+          <h2 class="package-title">Fun & Romance</h2>
+          <div class="package-location">
+            <i class="fas fa-map-marker-alt"></i>
+            <span>COCHIN & WONDERLA - JST (5)</span>
+          </div>
+        </div>
+        
+        <div class="package-body">
+          <div class="day-plan">
+            <h3 class="day-title">
+              <i class="far fa-sun"></i> DAY 1
+            </h3>
+            <p>Departure from your location, After Arriving – Transfer to Hotel and Refresh and Visit Sightseeing places like Cochin boating, Francis Xavier church, Vasco Da Gama square, Chinese Fishnet, Jewish synagogue, Dutch palace, Harbor view, Arabian sea view, bolgatty island view and Hotel check in (stay).</p>
+          </div>
+          
+          <div class="day-plan">
+            <h3 class="day-title">
+              <i class="far fa-sun"></i> DAY 2
+            </h3>
+            <p>After breakfast – Visit wonderla. Drop that your end of destination.</p>
+          </div>
+          
+          <div class="inclusion-section">
+            <div class="inclusion-box">
+              <h4 class="inclusion-title">Package Inclusions</h4>
+              <ul class="inclusion-list">
+                <li>All transfer vehicles</li>
+                <li>Accommodation on Twin sharing basis</li>
+                <li>Breakfast and dinner</li>
+                <li>Driver allowance, Parking, Toll, Permit charges</li>
+              </ul>
+            </div>
+            
+            <div class="inclusion-box">
+              <h4 class="inclusion-title">Package Exclusions</h4>
+              <ul class="inclusion-list exclusion-list">
+                <li>Any Meals other than mentioned in cost include</li>
+                <li>Entrance Fees and monuments etc.</li>
+                <li>Personal expenses of clients or any other expenses incurred beyond our control such as bad weather, Road closure, Landslides, Political disturbances, etc.</li>
+              </ul>
+            </div>
+          </div>
+          
+          <div class="special-notes">
+            <p><strong>Special Note:</strong> Tour time will be changed depends upon the arrival time</p>
+          </div>
+        </div>
+      </div>
+
+      <!-- MUNNAR - JST (6) -->
+      <div class="package-card">
+        <div class="package-header">
+          <h2 class="package-title">Tea Gardens Romance</h2>
+          <div class="package-location">
+            <i class="fas fa-map-marker-alt"></i>
+            <span>MUNNAR - JST (6)</span>
+          </div>
+        </div>
+        
+        <div class="package-body">
+          <div class="day-plan">
+            <h3 class="day-title">
+              <i class="far fa-sun"></i> DAY 1
+            </h3>
+            <p>Departure from your location, After reaching Munnar – Transfer to Hotel - Refresh and Visit Mattupetty dam lake, Echo point, Tea estate, Honey bee tree and Shooting point (stay).</p>
+          </div>
+          
+          <div class="day-plan">
+            <h3 class="day-title">
+              <i class="far fa-sun"></i> DAY 2
+            </h3>
+            <p>After breakfast – Visit Rajamalai Hills. Drop at end of your destination.</p>
+          </div>
+          
+          <div class="inclusion-section">
+            <div class="inclusion-box">
+              <h4 class="inclusion-title">Package Inclusions</h4>
+              <ul class="inclusion-list">
+                <li>All transfer vehicles</li>
+                <li>Accommodation on Twin sharing basis</li>
+                <li>Breakfast and dinner</li>
+                <li>Driver allowance, Parking, Toll, Permit charges</li>
+              </ul>
+            </div>
+            
+            <div class="inclusion-box">
+              <h4 class="inclusion-title">Package Exclusions</h4>
+              <ul class="inclusion-list exclusion-list">
+                <li>Any Meals other than mentioned in cost include</li>
+                <li>Entrance Fees and monuments etc.</li>
+                <li>Personal expenses of clients or any other expenses incurred beyond our control such as bad weather, Road closure, Landslides, Political disturbances, etc.</li>
+              </ul>
+            </div>
+          </div>
+          
+          <div class="special-notes">
+            <p><strong>Special Note:</strong> Tour time will be changed depends upon the arrival time</p>
+          </div>
+        </div>
+      </div>
+
+      <!-- VAGAMON & PEERMADE & KUMARAKOM - JST (7) -->
+      <div class="package-card">
+        <div class="package-header">
+          <h2 class="package-title">Hill & Backwaters Romance</h2>
+          <div class="package-location">
+            <i class="fas fa-map-marker-alt"></i>
+            <span>VAGAMON & PEERMADE & KUMARAKOM - JST (7)</span>
+          </div>
+        </div>
+        
+        <div class="package-body">
+          <div class="day-plan">
+            <h3 class="day-title">
+              <i class="far fa-sun"></i> DAY 1
+            </h3>
+            <p>Departure from your selected location, After Arrival – Transfer to Hotel – Visit Vagamon – Peermade sightseeing (stay).</p>
+          </div>
+          
+          <div class="day-plan">
+            <h3 class="day-title">
+              <i class="far fa-sun"></i> DAY 2
+            </h3>
+            <p>After breakfast – Kumarakom Boating. Drop at end of your selected destination.</p>
+          </div>
+          
+          <div class="inclusion-section">
+            <div class="inclusion-box">
+              <h4 class="inclusion-title">Package Inclusions</h4>
+              <ul class="inclusion-list">
+                <li>All transfer vehicles</li>
+                <li>Accommodation on Twin sharing basis</li>
+                <li>Breakfast and dinner</li>
+                <li>Driver allowance, Parking, Toll, Permit charges</li>
+              </ul>
+            </div>
+            
+            <div class="inclusion-box">
+              <h4 class="inclusion-title">Package Exclusions</h4>
+              <ul class="inclusion-list exclusion-list">
+                <li>Any Meals other than mentioned in cost include</li>
+                <li>Entrance Fees and monuments etc.</li>
+                <li>Personal expenses of clients or any other expenses incurred beyond our control such as bad weather, Road closure, Landslides, Political disturbances, etc.</li>
+              </ul>
+            </div>
+          </div>
+          
+          <div class="special-notes">
+            <p><strong>Special Note:</strong> Tour time will be changed depends upon the arrival time</p>
+          </div>
+        </div>
+      </div>
+
+      <!-- MYSORE - JST (8) -->
+      <div class="package-card">
+        <div class="package-header">
+          <h2 class="package-title">Royal Romance</h2>
+          <div class="package-location">
+            <i class="fas fa-map-marker-alt"></i>
+            <span>MYSORE - JST (8)</span>
+          </div>
+        </div>
+        
+        <div class="package-body">
+          <div class="day-plan">
+            <h3 class="day-title">
+              <i class="far fa-sun"></i> DAY 1
+            </h3>
+            <p>Departure from your location, After Arrival – Transfer to Hotel – visit Chamundeshwari Temple, Lalit mahal outside view, Nandi mysore palace, KRS Dam Brindavan garden (stay).</p>
+          </div>
+          
+          <div class="day-plan">
+            <h3 class="day-title">
+              <i class="far fa-sun"></i> DAY 2
+            </h3>
+            <p>After breakfast – Mysore Zoo, Srirangapatna, Gumbaz, Tippu summer palace, Srirangapatna Ranganathar Temple. Drop at your end of selected destination.</p>
+          </div>
+          
+          <div class="inclusion-section">
+            <div class="inclusion-box">
+              <h4 class="inclusion-title">Package Inclusions</h4>
+              <ul class="inclusion-list">
+                <li>All transfer vehicles</li>
+                <li>Accommodation on Twin sharing basis</li>
+                <li>Breakfast and dinner</li>
+                <li>Driver allowance, Parking, Toll, Permit charges</li>
+              </ul>
+            </div>
+            
+            <div class="inclusion-box">
+              <h4 class="inclusion-title">Package Exclusions</h4>
+              <ul class="inclusion-list exclusion-list">
+                <li>Any Meals other than mentioned in cost include</li>
+                <li>Entrance Fees and monuments etc.</li>
+                <li>Personal expenses of clients or any other expenses incurred beyond our control such as bad weather, Road closure, Landslides, Political disturbances, etc.</li>
+              </ul>
+            </div>
+          </div>
+          
+          <div class="special-notes">
+            <p><strong>Special Note:</strong> Tour time will be changed depends upon the arrival time</p>
+          </div>
+        </div>
+      </div>
+
+      <!-- BANGALORE & MYSORE - JST (9) -->
+      <div class="package-card">
+        <div class="package-header">
+          <h2 class="package-title">City & Royal Romance</h2>
+          <div class="package-location">
+            <i class="fas fa-map-marker-alt"></i>
+            <span>BANGALORE & MYSORE - JST (9)</span>
+          </div>
+        </div>
+        
+        <div class="package-body">
+          <div class="day-plan">
+            <h3 class="day-title">
+              <i class="far fa-sun"></i> DAY 1
+            </h3>
+            <p>Departure from your location, After Arrival Mysore – Transfer to Hotel – visit Chamundeshwari Temple, Lalit mahal outside view, Nandi mysore palace, Gumbaz, Tipu summer palace, Srirangapatna, KRS Dam Brindavan garden (stay).</p>
+          </div>
+          
+          <div class="day-plan">
+            <h3 class="day-title">
+              <i class="far fa-sun"></i> DAY 2
+            </h3>
+            <p>After breakfast – Departure to Bangalore – Arrival and visit Vishweshwar museum, Cubbon Park, Vidhana Soudha, Lal bagh, Iskon Temple. Drop at your end of selected destination.</p>
+          </div>
+          
+          <div class="inclusion-section">
+            <div class="inclusion-box">
+              <h4 class="inclusion-title">Package Inclusions</h4>
+              <ul class="inclusion-list">
+                <li>All transfer vehicles</li>
+                <li>Accommodation on Twin sharing basis</li>
+                <li>Breakfast and dinner</li>
+                <li>Driver allowance, Parking, Toll, Permit charges</li>
+              </ul>
+            </div>
+            
+            <div class="inclusion-box">
+              <h4 class="inclusion-title">Package Exclusions</h4>
+              <ul class="inclusion-list exclusion-list">
+                <li>Any Meals other than mentioned in cost include</li>
+                <li>Entrance Fees and monuments etc.</li>
+                <li>Personal expenses of clients or any other expenses incurred beyond our control such as bad weather, Road closure, Landslides, Political disturbances, etc.</li>
+              </ul>
+            </div>
+          </div>
+          
+          <div class="special-notes">
+            <p><strong>Special Note:</strong> Tour time will be changed depends upon the arrival time</p>
+          </div>
+        </div>
+      </div>
+
+      <!-- 3 Days Packages -->
+      <h2 class="section-title" style="margin-top: 4rem;">3 Days Packages</h2>
+
+      <!-- OOTY & CONNOOR & BLACK THUNDER - JST (10) -->
+      <div class="package-card">
+        <div class="package-header">
+          <h2 class="package-title">Hill Station Adventure Romance</h2>
+          <div class="package-location">
+            <i class="fas fa-map-marker-alt"></i>
+            <span>OOTY & CONNOOR & BLACK THUNDER - JST (10)</span>
+          </div>
+        </div>
+        
+        <div class="package-body">
+          <div class="day-plan">
+            <h3 class="day-title">
+              <i class="far fa-sun"></i> DAY 1
+            </h3>
+            <p>Departure from your location, After Arrival Ooty – Transfer to Hotel – Visit Ooty Sightseeing – Lake, Doddabetta, Botanical Garden (stay).</p>
+          </div>
+          
+          <div class="day-plan">
+            <h3 class="day-title">
+              <i class="far fa-sun"></i> DAY 2
+            </h3>
+            <p>After breakfast – Departure to Coonoor – Arrival and visit Ketti Valley, MRC Tea estate, Sing Park, Lamb's Rock, Dolphin's Nose, Catherine waterfalls view, Tea Factory (stay).</p>
+          </div>
+          
+          <div class="day-plan">
+            <h3 class="day-title">
+              <i class="far fa-sun"></i> DAY 3
+            </h3>
+            <p>After breakfast – Departure to Black thunder. Drop at selected end of your destination.</p>
+          </div>
+          
+          <div class="inclusion-section">
+            <div class="inclusion-box">
+              <h4 class="inclusion-title">Package Inclusions</h4>
+              <ul class="inclusion-list">
+                <li>All transfer vehicles</li>
+                <li>Accommodation on Twin sharing basis</li>
+                <li>Breakfast and dinner</li>
+                <li>Driver allowance, Parking, Toll, Permit charges</li>
+              </ul>
+            </div>
+            
+            <div class="inclusion-box">
+              <h4 class="inclusion-title">Package Exclusions</h4>
+              <ul class="inclusion-list exclusion-list">
+                <li>Any Meals other than mentioned in cost include</li>
+                <li>Entrance Fees and monuments etc.</li>
+                <li>Personal expenses of clients or any other expenses incurred beyond our control such as bad weather, Road closure, Landslides, Political disturbances, etc.</li>
+              </ul>
+            </div>
+          </div>
+          
+          <div class="special-notes">
+            <p><strong>Special Note:</strong> Tour time will be changed depends upon the arrival time</p>
+          </div>
+        </div>
+      </div>
+
+      <!-- POLLACHI & VALPARAI & TOPSLIP - JST (11) -->
+      <div class="package-card">
+        <div class="package-header">
+          <h2 class="package-title">Forest & Waterfall Romance</h2>
+          <div class="package-location">
+            <i class="fas fa-map-marker-alt"></i>
+            <span>POLLACHI & VALPARAI & TOPSLIP - JST (11)</span>
+          </div>
+        </div>
+        
+        <div class="package-body">
+          <div class="day-plan">
+            <h3 class="day-title">
+              <i class="far fa-sun"></i> DAY 1
+            </h3>
+            <p>Departure from your location, After Arrival Pollachi – Transfer to Hotel – Visit Topslip forest, scenic places and Forest safari (stay).</p>
+          </div>
+          
+          <div class="day-plan">
+            <h3 class="day-title">
+              <i class="far fa-sun"></i> DAY 2
+            </h3>
+            <p>After breakfast – Visit Valparai – Tea estate, Nirar dam, Chinnar dam, Balaji temple and koolangal falls (stay).</p>
+          </div>
+          
+          <div class="day-plan">
+            <h3 class="day-title">
+              <i class="far fa-sun"></i> DAY 3
+            </h3>
+            <p>After breakfast – visit monkey falls – Azhiyar dam. Drop at your end of selected destination.</p>
+          </div>
+          
+          <div class="inclusion-section">
+            <div class="inclusion-box">
+              <h4 class="inclusion-title">Package Inclusions</h4>
+              <ul class="inclusion-list">
+                <li>All transfer vehicles</li>
+                <li>Accommodation on Twin sharing basis</li>
+                <li>Breakfast and dinner</li>
+                <li>Driver allowance, Parking, Toll, Permit charges</li>
+              </ul>
+            </div>
+            
+            <div class="inclusion-box">
+              <h4 class="inclusion-title">Package Exclusions</h4>
+              <ul class="inclusion-list exclusion-list">
+                <li>Any Meals other than mentioned in cost include</li>
+                <li>Entrance Fees and monuments etc.</li>
+                <li>Personal expenses of clients or any other expenses incurred beyond our control such as bad weather, Road closure, Landslides, Political disturbances, etc.</li>
+              </ul>
+            </div>
+          </div>
+          
+          <div class="special-notes">
+            <p><strong>Special Note:</strong> Tour time will be changed depends upon the arrival time</p>
+          </div>
+        </div>
+      </div>
+
+      <!-- WAYANAD - JST (12) -->
+      <div class="package-card">
+        <div class="package-header">
+          <h2 class="package-title">Nature Lovers' Romance</h2>
+          <div class="package-location">
+            <i class="fas fa-map-marker-alt"></i>
+            <span>WAYANAD - JST (12)</span>
+          </div>
+        </div>
+        
+        <div class="package-body">
+          <div class="day-plan">
+            <h3 class="day-title">
+              <i class="far fa-sun"></i> DAY 1
+            </h3>
+            <p>Departure from your location, After Arrival – Transfer to Wayanad Hotel – Visit Kuruvadweep Island (stay).</p>
+          </div>
+          
+          <div class="day-plan">
+            <h3 class="day-title">
+              <i class="far fa-sun"></i> DAY 2
+            </h3>
+            <p>After breakfast – Visit Soochipara waterfalls – Edakkal Caves (stay).</p>
+          </div>
+          
+          <div class="day-plan">
+            <h3 class="day-title">
+              <i class="far fa-sun"></i> DAY 3
+            </h3>
+            <p>After breakfast – Visit Pookot Lake – View point. Drop at end of selected your destination.</p>
+          </div>
+          
+          <div class="inclusion-section">
+            <div class="inclusion-box">
+              <h4 class="inclusion-title">Package Inclusions</h4>
+              <ul class="inclusion-list">
+                <li>All transfer vehicles</li>
+                <li>Accommodation on Twin sharing basis</li>
+                <li>Breakfast and dinner</li>
+                <li>Driver allowance, Parking, Toll, Permit charges</li>
+              </ul>
+            </div>
+            
+            <div class="inclusion-box">
+              <h4 class="inclusion-title">Package Exclusions</h4>
+              <ul class="inclusion-list exclusion-list">
+                <li>Any Meals other than mentioned in cost include</li>
+                <li>Entrance Fees and monuments etc.</li>
+                <li>Personal expenses of clients or any other expenses incurred beyond our control such as bad weather, Road closure, Landslides, Political disturbances, etc.</li>
+              </ul>
+            </div>
+          </div>
+          
+          <div class="special-notes">
+            <p><strong>Special Note:</strong> Tour time will be changed depends upon the arrival time</p>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <footer>
+    <div class="footer-content">
+      <div class="social-links">
+        <a href="https://www.facebook.com/JeevasaaraTourism/" target="_blank">
+          <i class="fab fa-facebook-f"></i>
+        </a>
+        <a href="https://wa.me/message/NN6JUPEZV6IXJ1" target="_blank">
+          <i class="fab fa-whatsapp"></i>
+        </a>
+        <a href="https://www.instagram.com/jeevasaara_cabss?igsh=aTNiNmlrOTAycnE4" target="_blank">
+          <i class="fab fa-instagram"></i>
+        </a>
+        <a href="https://www.youtube.com/@vjeevasaracabs9786" target="_blank">
+          <i class="fab fa-youtube"></i>
+        </a>
+      </div>
+      <p class="copyright">&copy; 2023 Jeevasaara Tours. All Rights Reserved.</p>
+    </div>
+  </footer>
+</body>
+</html>

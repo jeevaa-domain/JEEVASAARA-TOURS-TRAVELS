@@ -1,0 +1,2959 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Explore India - Tours & Travels</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <style>
+        /* Header Slider Styles */
+.header-slider {
+    position: relative;
+    width: 100%;
+    height: 100%;
+    overflow: hidden;
+}
+
+.slider-container {
+    position: absolute;
+    width: 1000%; /* 10 images */
+    height: 100%;
+    display: flex;
+    animation: slide 50s infinite;
+}
+
+.slider-image {
+    width: 10%;
+    height: 100%;
+    object-fit: cover;
+}
+
+@keyframes slide {
+    0% { transform: translateX(0); }
+    10% { transform: translateX(0); }
+    15% { transform: translateX(-10%); }
+    25% { transform: translateX(-10%); }
+    30% { transform: translateX(-20%); }
+    40% { transform: translateX(-20%); }
+    45% { transform: translateX(-30%); }
+    55% { transform: translateX(-30%); }
+    60% { transform: translateX(-40%); }
+    70% { transform: translateX(-40%); }
+    75% { transform: translateX(-50%); }
+    85% { transform: translateX(-50%); }
+    90% { transform: translateX(-60%); }
+    100% { transform: translateX(-60%); }
+}
+
+/* Pause animation on hover */
+.header-slider:hover .slider-container {
+    animation-play-state: paused;
+}
+        .highlight-e {
+  color: #ffcc00; /* Yellow or any standout color */
+  font-weight: 900; /* Extra bold */
+  font-size: 1.2em; /* Slightly larger */
+}
+/* Header Slider Styles */
+.header-slider {
+    position: relative;
+    width: 100%;
+    height: 100%;
+    overflow: hidden;
+}
+
+.slider-container {
+    position: absolute;
+    width: 1000%; /* 10 images */
+    height: 100%;
+    display: flex;
+    animation: slide 50s infinite;
+}
+
+.slider-image {
+    width: 10%;
+    height: 100%;
+    object-fit: cover;
+}
+
+@keyframes slide {
+    0% { transform: translateX(0); }
+    10% { transform: translateX(0); }
+    15% { transform: translateX(-10%); }
+    25% { transform: translateX(-10%); }
+    30% { transform: translateX(-20%); }
+    40% { transform: translateX(-20%); }
+    45% { transform: translateX(-30%); }
+    55% { transform: translateX(-30%); }
+    60% { transform: translateX(-40%); }
+    70% { transform: translateX(-40%); }
+    75% { transform: translateX(-50%); }
+    85% { transform: translateX(-50%); }
+    90% { transform: translateX(-60%); }
+    100% { transform: translateX(-60%); }
+}
+
+/* Pause animation on hover */
+.header-slider:hover .slider-container {
+    animation-play-state: paused;
+}
+
+        /* Global Styles */
+        :root {
+            --primary: #2a9d8f;
+            --secondary: #264653;
+            --accent: #e9c46a;
+            --light: #f8f9fa;
+            --dark: #212529;
+            --text: #444;
+            --danger: #e76f51;
+        }
+
+
+        
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Poppins', sans-serif;
+        }
+        
+        body {
+            background-color: var(--light);
+            color: var(--text);
+            line-height: 1.6;
+        }
+        
+        @keyframes fadeIn {
+            from { opacity: 0; transform: translateY(20px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+        
+        .container {
+            width: 90%;
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 20px 0;
+            animation: fadeIn 0.5s ease-out;
+        }
+        
+        h1, h2, h3, h4 {
+            margin-bottom: 20px;
+            color: var(--secondary);
+            font-weight: 600;
+        }
+        
+        p {
+            margin-bottom: 15px;
+        }
+        
+        a {
+            text-decoration: none;
+            color: var(--primary);
+            transition: all 0.3s;
+        }
+        
+        a:hover {
+            color: var(--secondary);
+        }
+        
+        .btn {
+            display: inline-flex;
+            align-items: center;
+            gap: 8px;
+            padding: 12px 25px;
+            background: linear-gradient(to right, var(--primary), #31b0a2);
+            color: white;
+            text-decoration: none;
+            border-radius: 50px;
+            transition: all 0.3s;
+            font-weight: 500;
+            border: none;
+            cursor: pointer;
+        }
+        
+        .btn:hover {
+            background: linear-gradient(to right, #21867a, #2a9d8f);
+            box-shadow: 0 5px 15px rgba(42, 157, 143, 0.3);
+            transform: translateY(-2px);
+        }
+        
+        .btn-outline {
+            background: transparent;
+            border: 2px solid var(--primary);
+            color: var(--primary);
+        }
+        
+        .btn-outline:hover {
+            background: var(--primary);
+            color: white;
+        }
+        
+        .text-center {
+            text-align: center;
+        }
+        
+        .section {
+            padding: 80px 0;
+        }
+        
+        .section-title {
+            text-align: center;
+            margin-bottom: 50px;
+            position: relative;
+        }
+        
+        .section-title h2 {
+            font-size: 2.5rem;
+            margin-bottom: 15px;
+        }
+        
+        .section-title p {
+            color: #666;
+            font-size: 1.1rem;
+            max-width: 700px;
+            margin: 0 auto;
+        }
+        
+        .section-title::after {
+            content: '';
+            display: block;
+            width: 100px;
+            height: 4px;
+            background: linear-gradient(to right, var(--primary), var(--accent));
+            margin: 20px auto 0;
+            border-radius: 2px;
+        }
+        
+        /* Navigation */
+        .navbar {
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            background-color: white;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+            z-index: 1000;
+            transition: all 0.3s;
+        }
+        
+        .navbar.scrolled {
+            padding: 10px 0;
+            background-color: rgba(255,255,255,0.95);
+        }
+        
+        .navbar-container {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 15px 0;
+        }
+        
+        .logo {
+            font-size: 1.8rem;
+            font-weight: 700;
+            color: var(--secondary);
+            display: flex;
+            align-items: center;
+            gap: 10px;
+        }
+        
+        .logo i {
+            color: var(--primary);
+        }
+        
+        .nav-links {
+            display: flex;
+            gap: 30px;
+        }
+        
+        .nav-links a {
+            color: var(--dark);
+            font-weight: 500;
+            position: relative;
+            padding: 5px 0;
+        }
+        
+        .nav-links a::after {
+            content: '';
+            position: absolute;
+            bottom: 0;
+            left: 0;
+            width: 0;
+            height: 2px;
+            background-color: var(--primary);
+            transition: width 0.3s;
+        }
+        
+        .nav-links a:hover::after {
+            width: 100%;
+        }
+        
+        .nav-links a.active {
+            color: var(--primary);
+        }
+        
+        .mobile-menu-btn {
+            display: none;
+            background: none;
+            border: none;
+            font-size: 1.5rem;
+            color: var(--dark);
+            cursor: pointer;
+        }
+        
+        /* Header */
+           .header {
+            background: linear-gradient(135deg, rgba(0,0,0,0.8), rgba(0,0,0,0.6)), 
+                        url('Gemini_Generated_Image_vl0m73vl0m73vl0m.png');
+            background-size: cover;
+            background-position: center;
+            color: white;
+            padding: 180px 0 120px;
+            text-align: center;
+            position: relative;
+            overflow: hidden;
+        }
+   
+        
+        .header::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 90%;
+            height: 100%;
+            background: linear-gradient(to right, rgba(42, 157, 143, 0.3), rgba(233, 196, 106, 0.3));
+            z-index: 0;
+        }
+        
+        .header-content {
+            position: relative;
+            z-index: 1;
+        }
+        
+        .header-content h1 {
+            font-size: 3.5rem;
+            margin-bottom: 20px;
+            color: white;
+            text-shadow: 2px 2px 4px rgba(0,0,0,0.3);
+            animation: fadeIn 1s ease-out;
+        }
+        
+        .header-content p {
+            font-size: 1.3rem;
+            max-width: 700px;
+            margin: 0 auto 30px;
+            color: rgba(255,255,255,0.9);
+        }
+        
+        .search-bar {
+            display: flex;
+            max-width: 600px;
+            margin: 0 auto;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+            border-radius: 50px;
+            overflow: hidden;
+        }
+        
+        .search-bar input {
+            flex: 1;
+            padding: 18px 25px;
+            border: none;
+            font-size: 1rem;
+            outline: none;
+        }
+        
+        .search-bar button {
+            padding: 0 30px;
+            background-color: var(--accent);
+            color: var(--secondary);
+            border: none;
+            cursor: pointer;
+            font-weight: 600;
+            transition: all 0.3s;
+            display: flex;
+            align-items: center;
+            gap: 8px;
+        }
+        
+        .search-bar button:hover {
+            background-color: #f4a261;
+        }
+        
+        /* States Section */
+        .states-section {
+            background-color: white;
+        }
+        
+        .states-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(320px, 1fr));
+            gap: 30px;
+        }
+        
+        .state-card {
+            background-color: white;
+            border-radius: 12px;
+            overflow: hidden;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.08);
+            transition: all 0.4s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+            cursor: pointer;
+            position: relative;
+        }
+        
+        .state-card:hover {
+            transform: translateY(-10px);
+            box-shadow: 0 15px 40px rgba(0,0,0,0.15);
+        }
+        
+        .state-card-img {
+            height: 220px;
+            overflow: hidden;
+            position: relative;
+        }
+        
+        .state-card-img img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            transition: transform 0.8s;
+        }
+        
+        .state-card:hover .state-card-img img {
+            transform: scale(1.1);
+        }
+        
+        .state-card-content {
+            padding: 25px;
+            position: relative;
+        }
+        
+        .state-card-content h3 {
+            margin-bottom: 15px;
+            color: var(--secondary);
+            font-size: 1.5rem;
+        }
+        
+        .state-card-content p {
+            margin-bottom: 20px;
+            color: #666;
+            font-size: 0.95rem;
+        }
+        
+        /* About Us Section */
+        .about-section {
+            background-color: var(--light);
+        }
+        
+        .about-content {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 50px;
+            align-items: center;
+        }
+        
+        .about-image {
+            border-radius: 12px;
+            overflow: hidden;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.1);
+        }
+        
+        .about-image img {
+            width: 100%;
+            height: auto;
+            display: block;
+        }
+        
+        .about-text h2 {
+            font-size: 2rem;
+            margin-bottom: 20px;
+            color: var(--secondary);
+        }
+        
+        .about-text p {
+            margin-bottom: 20px;
+        }
+        
+        .features {
+            margin-top: 30px;
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 20px;
+        }
+        
+        .feature-item {
+            display: flex;
+            gap: 15px;
+        }
+        
+        .feature-icon {
+            width: 50px;
+            height: 50px;
+            background-color: var(--primary);
+            color: white;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 1.2rem;
+            flex-shrink: 0;
+        }
+        
+        .feature-content h4 {
+            margin-bottom: 5px;
+            font-size: 1.1rem;
+        }
+        
+        .feature-content p {
+            font-size: 0.9rem;
+            color: #666;
+        }
+        
+        /* Services Section */
+        .services-section {
+            background-color: white;
+        }
+        
+        .services-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+            gap: 30px;
+        }
+        
+        .service-card {
+            background-color: var(--light);
+            border-radius: 12px;
+            padding: 30px;
+            text-align: center;
+            transition: all 0.3s;
+        }
+        
+        .service-card:hover {
+            transform: translateY(-10px);
+            box-shadow: 0 10px 30px rgba(0,0,0,0.1);
+        }
+        
+        .service-icon {
+            width: 80px;
+            height: 80px;
+            background-color: var(--primary);
+            color: white;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 2rem;
+            margin: 0 auto 20px;
+        }
+        
+        .service-card h3 {
+            margin-bottom: 15px;
+        }
+        
+        /* Testimonials Section */
+        .testimonials-section {
+            background-color: var(--light);
+        }
+        
+        .testimonials-slider {
+            max-width: 800px;
+            margin: 0 auto;
+        }
+        
+        .testimonial-card {
+            background-color: white;
+            border-radius: 12px;
+            padding: 30px;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.05);
+            margin: 20px;
+            position: relative;
+        }
+        
+        .testimonial-card::before {
+            content: '\201C';
+            position: absolute;
+            top: 20px;
+            left: 20px;
+            font-size: 4rem;
+            color: rgba(42, 157, 143, 0.1);
+            font-family: serif;
+            line-height: 1;
+        }
+        
+        .testimonial-content {
+            margin-bottom: 20px;
+            font-style: italic;
+            color: #666;
+            position: relative;
+            z-index: 1;
+        }
+        
+        .testimonial-author {
+            display: flex;
+            align-items: center;
+            gap: 15px;
+        }
+        
+        .author-avatar {
+            width: 60px;
+            height: 60px;
+            border-radius: 50%;
+            overflow: hidden;
+        }
+        
+        .author-avatar img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+        }
+        
+        .author-info h4 {
+            margin-bottom: 5px;
+        }
+        
+        .author-info p {
+            color: #666;
+            font-size: 0.9rem;
+        }
+        
+        /* Contact Section */
+        .contact-section {
+            background-color: white;
+        }
+        
+        .contact-container {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 50px;
+        }
+        
+        .contact-info h3 {
+            margin-bottom: 20px;
+        }
+        
+        .contact-details {
+            margin-bottom: 30px;
+        }
+        
+        .contact-item {
+            display: flex;
+            align-items: flex-start;
+            gap: 15px;
+            margin-bottom: 20px;
+        }
+        
+        .contact-icon {
+            width: 50px;
+            height: 50px;
+            background-color: var(--light);
+            color: var(--primary);
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 1.2rem;
+            flex-shrink: 0;
+        }
+        
+        .contact-text h4 {
+            margin-bottom: 5px;
+        }
+        
+        .contact-text a:hover {
+            color: var(--secondary);
+        }
+        
+        .social-links {
+            display: flex;
+            gap: 15px;
+        }
+        
+        .social-links a {
+            width: 40px;
+            height: 40px;
+            background-color: var(--light);
+            color: var(--primary);
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            transition: all 0.3s;
+        }
+        
+        .social-links a:hover {
+            background-color: var(--primary);
+            color: white;
+            transform: translateY(-3px);
+        }
+        
+        .contact-form .form-group {
+            margin-bottom: 20px;
+        }
+        
+        .contact-form label {
+            display: block;
+            margin-bottom: 8px;
+            font-weight: 500;
+        }
+        
+        .contact-form input,
+        .contact-form textarea {
+            width: 100%;
+            padding: 12px 15px;
+            border: 1px solid #ddd;
+            border-radius: 8px;
+            font-size: 1rem;
+            transition: all 0.3s;
+        }
+        
+        .contact-form input:focus,
+        .contact-form textarea:focus {
+            outline: none;
+            border-color: var(--primary);
+            box-shadow: 0 0 0 3px rgba(42, 157, 143, 0.2);
+        }
+        
+        .contact-form textarea {
+            min-height: 150px;
+            resize: vertical;
+        }
+        
+        /* Districts Modal */
+        .modal {
+            display: none;
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background-color: rgba(0,0,0,0.9);
+            z-index: 1000;
+            overflow-y: auto;
+            padding: 40px 0;
+            opacity: 0;
+            transition: opacity 0.3s;
+        }
+        
+        .modal.show {
+            opacity: 1;
+        }
+        
+        .modal-content {
+            background-color: white;
+            width: 90%;
+            max-width: 1000px;
+            margin: 0 auto;
+            border-radius: 12px;
+            padding: 40px;
+            position: relative;
+            transform: translateY(20px);
+            transition: transform 0.3s;
+        }
+        
+        .modal.show .modal-content {
+            transform: translateY(0);
+        }
+        
+        .close-modal {
+            position: absolute;
+            top: 20px;
+            right: 20px;
+            font-size: 1.8rem;
+            cursor: pointer;
+            color: #999;
+            transition: color 0.3s;
+            background: none;
+            border: none;
+            width: 40px;
+            height: 40px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            border-radius: 50%;
+        }
+        
+        .close-modal:hover {
+            color: var(--primary);
+            background-color: rgba(0,0,0,0.05);
+        }
+        
+        .modal-header {
+            margin-bottom: 30px;
+            text-align: center;
+        }
+        
+        .modal-header h2 {
+            font-size: 2.2rem;
+            color: var(--secondary);
+        }
+        
+        .modal-header p {
+            color: #666;
+            max-width: 600px;
+            margin: 0 auto;
+        }
+        
+        .districts-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+            gap: 25px;
+        }
+        
+        .district-card {
+            background-color: white;
+            border-radius: 10px;
+            overflow: hidden;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.05);
+            transition: all 0.3s;
+            border: 1px solid #eee;
+        }
+        
+        .district-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 10px 25px rgba(0,0,0,0.1);
+            border-color: var(--primary);
+        }
+        
+        .district-card-img {
+            height: 180px;
+            overflow: hidden;
+        }
+        
+        .district-card-img img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            transition: transform 0.5s;
+        }
+        
+        .district-card:hover .district-card-img img {
+            transform: scale(1.05);
+        }
+        
+        .district-card-content {
+            padding: 20px;
+        }
+        
+        .district-card-content h4 {
+            margin-bottom: 15px;
+            color: var(--secondary);
+            font-size: 1.3rem;
+        }
+        
+        .attractions-list {
+            list-style-type: none;
+            font-size: 0.9rem;
+            color: #666;
+            margin-bottom: 20px;
+        }
+        
+        .attractions-list li {
+            margin-bottom: 8px;
+            position: relative;
+            padding-left: 20px;
+            display: flex;
+            align-items: center;
+        }
+        
+        .attractions-list li::before {
+            content: '';
+            position: absolute;
+            left: 0;
+            width: 8px;
+            height: 8px;
+            background-color: var(--accent);
+            border-radius: 50%;
+        }
+        
+        /* District Details Page */
+        .district-details {
+            display: none;
+            padding: 100px 0 60px;
+            background-color: white;
+        }
+        
+        .district-header {
+            position: relative;
+            height: 400px;
+            overflow: hidden;
+            margin-bottom: 40px;
+            border-radius: 12px;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.1);
+        }
+        
+        .district-header img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+        }
+        
+        .district-header-content {
+            position: absolute;
+            bottom: 0;
+            left: 0;
+            width: 100%;
+            padding: 40px;
+            background: linear-gradient(to top, rgba(0,0,0,0.8), transparent);
+            color: white;
+        }
+        
+        .district-header-content h1 {
+            color: white;
+            font-size: 3rem;
+            margin-bottom: 10px;
+        }
+        
+        .district-header-content p {
+            color: rgba(255,255,255,0.9);
+            max-width: 700px;
+        }
+        
+        .back-btn {
+            display: inline-flex;
+            align-items: center;
+            gap: 8px;
+            padding: 12px 25px;
+            background-color: white;
+            color: var(--secondary);
+            text-decoration: none;
+            border-radius: 50px;
+            transition: all 0.3s;
+            font-weight: 500;
+            margin-bottom: 30px;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+        }
+        
+        .back-btn:hover {
+            background-color: var(--light);
+            transform: translateX(-5px);
+        }
+        
+        .district-info {
+            display: grid;
+            grid-template-columns: 1fr 300px;
+            gap: 40px;
+            margin-bottom: 40px;
+        }
+        
+        .district-about h2 {
+            font-size: 1.8rem;
+            margin-bottom: 20px;
+            position: relative;
+            padding-bottom: 10px;
+        }
+        
+        .district-about h2::after {
+            content: '';
+            position: absolute;
+            bottom: 0;
+            left: 0;
+            width: 60px;
+            height: 4px;
+            background: linear-gradient(to right, var(--primary), var(--accent));
+            border-radius: 2px;
+        }
+        
+        .district-highlights {
+            background-color: var(--light);
+            padding: 30px;
+            border-radius: 12px;
+            height: fit-content;
+        }
+        
+        .district-highlights h3 {
+            font-size: 1.3rem;
+            margin-bottom: 20px;
+            display: flex;
+            align-items: center;
+            gap: 10px;
+        }
+        
+        .highlight-item {
+            display: flex;
+            align-items: center;
+            gap: 15px;
+            margin-bottom: 20px;
+        }
+        
+        .highlight-icon {
+            width: 50px;
+            height: 50px;
+            background-color: var(--primary);
+            color: white;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 1.2rem;
+            flex-shrink: 0;
+        }
+        
+        .highlight-content h4 {
+            margin-bottom: 5px;
+            font-size: 1.1rem;
+        }
+        
+        .highlight-content p {
+            font-size: 0.9rem;
+            color: #666;
+        }
+        
+        .attractions-section {
+            margin-bottom: 40px;
+        }
+        
+        .attractions-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+            gap: 25px;
+        }
+        
+        .attraction-card {
+            background-color: white;
+            border-radius: 10px;
+            overflow: hidden;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.05);
+            transition: all 0.3s;
+            border: 1px solid #eee;
+        }
+        
+        .attraction-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 10px 25px rgba(0,0,0,0.1);
+        }
+        
+        .attraction-card-img {
+            height: 200px;
+            overflow: hidden;
+        }
+        
+        .attraction-card-img img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            transition: transform 0.5s;
+        }
+        
+        .attraction-card:hover .attraction-card-img img {
+            transform: scale(1.05);
+        }
+        
+        .attraction-card-content {
+            padding: 20px;
+        }
+        
+        .attraction-card-content h4 {
+            margin-bottom: 10px;
+            color: var(--secondary);
+        }
+        
+        .attraction-card-content p {
+            font-size: 0.9rem;
+            color: #666;
+            margin-bottom: 15px;
+        }
+        
+        .learn-more {
+            display: inline-flex;
+            align-items: center;
+            gap: 5px;
+            color: var(--primary);
+            font-size: 0.9rem;
+            text-decoration: none;
+            font-weight: 500;
+        }
+        
+        .learn-more:hover {
+            text-decoration: underline;
+        }
+        
+        /* Gallery Section */
+        .gallery-section {
+            margin-bottom: 40px;
+        }
+        
+        .gallery-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(250px, 1fr));
+            gap: 15px;
+        }
+        
+        .gallery-item {
+            height: 200px;
+            border-radius: 8px;
+            overflow: hidden;
+            position: relative;
+            cursor: pointer;
+        }
+        
+        .gallery-item img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            transition: transform 0.5s;
+        }
+        
+        .gallery-item:hover img {
+            transform: scale(1.05);
+        }
+        
+        .gallery-item::after {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background: rgba(0,0,0,0.3);
+            opacity: 0;
+            transition: opacity 0.3s;
+        }
+        
+        .gallery-item:hover::after {
+            opacity: 1;
+        }
+        
+        /* How to Reach Section */
+        .how-to-reach {
+            background-color: var(--light);
+            padding: 40px;
+            border-radius: 12px;
+        }
+        
+        .transport-options {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(250px, 1fr));
+            gap: 20px;
+            margin-top: 20px;
+        }
+        
+        .transport-card {
+            background-color: white;
+            padding: 20px;
+            border-radius: 8px;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.05);
+        }
+        
+        .transport-card h4 {
+            display: flex;
+            align-items: center;
+            gap: 10px;
+            margin-bottom: 15px;
+            color: var(--secondary);
+        }
+        
+        .transport-card h4 i {
+            color: var(--primary);
+        }
+        
+        /* Search Results */
+        .search-results {
+            display: none;
+            padding: 100px 0 60px;
+            background-color: white;
+        }
+        
+        .search-results-container {
+            max-width: 800px;
+            margin: 0 auto;
+            text-align: center;
+        }
+        
+        .search-results-container h2 {
+            margin-bottom: 30px;
+        }
+        
+        .search-results-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(250px, 1fr));
+            gap: 20px;
+            margin-bottom: 40px;
+        }
+        
+        .no-results {
+            padding: 40px;
+            background-color: var(--light);
+            border-radius: 12px;
+        }
+        
+        .no-results i {
+            font-size: 3rem;
+            color: var(--danger);
+            margin-bottom: 20px;
+        }
+        
+        /* Footer */
+        footer {
+            background-color: var(--secondary);
+            color: white;
+            padding: 60px 0 30px;
+        }
+        
+        .footer-content {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 40px;
+            margin-bottom: 40px;
+        }
+        
+        .footer-column h3 {
+            color: white;
+            margin-bottom: 25px;
+            position: relative;
+            padding-bottom: 10px;
+        }
+        
+        .footer-column h3::after {
+            content: '';
+            position: absolute;
+            bottom: 0;
+            left: 0;
+            width: 40px;
+            height: 3px;
+            background-color: var(--accent);
+        }
+        
+        .footer-column p {
+            color: rgba(255,255,255,0.7);
+            margin-bottom: 15px;
+        }
+        
+        .footer-links {
+            list-style: none;
+        }
+        
+        .footer-links li {
+            margin-bottom: 12px;
+        }
+        
+        .footer-links a {
+            color: rgba(255,255,255,0.7);
+            transition: color 0.3s;
+            display: flex;
+            align-items: center;
+            gap: 8px;
+        }
+        
+        .footer-links a:hover {
+            color: var(--accent);
+        }
+        
+        .social-links {
+            display: flex;
+            gap: 15px;
+            margin-top: 20px;
+        }
+        
+        .social-links a {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            width: 40px;
+            height: 40px;
+            background-color: rgba(255,255,255,0.1);
+            color: white;
+            border-radius: 50%;
+            transition: all 0.3s;
+        }
+        
+        .social-links a:hover {
+            background-color: var(--accent);
+            color: var(--secondary);
+            transform: translateY(-3px);
+        }
+        
+        .footer-bottom {
+            text-align: center;
+            padding-top: 30px;
+            border-top: 1px solid rgba(255,255,255,0.1);
+        }
+        
+        .copyright {
+            font-size: 0.9rem;
+            color: rgba(255,255,255,0.5);
+        }
+        
+        /* Responsive */
+        @media (max-width: 1024px) {
+            .about-content {
+                grid-template-columns: 1fr;
+            }
+            
+            .about-image {
+                order: -1;
+            }
+            
+            .contact-container {
+                grid-template-columns: 1fr;
+            }
+            
+            .district-info {
+                grid-template-columns: 1fr;
+            }
+            
+            .district-header {
+                height: 350px;
+            }
+            
+            .district-header-content h1 {
+                font-size: 2.5rem;
+            }
+        }
+        
+        @media (max-width: 768px) {
+            .navbar-container {
+                padding: 15px;
+            }
+            
+            .nav-links {
+                position: fixed;
+                top: 80px;
+                left: -100%;
+                width: 100%;
+                height: calc(100vh - 80px);
+                background-color: white;
+                flex-direction: column;
+                align-items: center;
+                justify-content: center;
+                gap: 30px;
+                transition: all 0.3s;
+                z-index: 999;
+            }
+            
+            .nav-links.active {
+                left: 0;
+            }
+            
+            .mobile-menu-btn {
+                display: block;
+            }
+            
+            .header {
+                padding: 150px 0 100px;
+            }
+            
+            .header-content h1 {
+                font-size: 2.5rem;
+            }
+            
+            .header-content p {
+                font-size: 1.1rem;
+            }
+            
+            .search-bar {
+                flex-direction: column;
+                border-radius: 8px;
+            }
+            
+            .search-bar input {
+                border-radius: 8px;
+                margin-bottom: 10px;
+            }
+            
+            .search-bar button {
+                border-radius: 8px;
+                justify-content: center;
+            }
+            
+            .section-title h2 {
+                font-size: 2rem;
+            }
+            
+            .features {
+                grid-template-columns: 1fr;
+            }
+            
+            .district-header {
+                height: 300px;
+            }
+            
+            .district-header-content {
+                padding: 30px;
+            }
+            
+            .district-header-content h1 {
+                font-size: 2rem;
+            }
+            
+            .modal-content {
+                padding: 30px 20px;
+            }
+        }
+        
+        @media (max-width: 480px) {
+            .header-content h1 {
+                font-size: 2rem;
+            }
+            
+            .header-content p {
+                font-size: 1rem;
+            }
+            
+            .district-header {
+                height: 250px;
+            }
+            
+            .district-header-content {
+                padding: 20px;
+            }
+            
+            .district-header-content h1 {
+                font-size: 1.8rem;
+            }
+        }
+    </style>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="container navbar-container">
+            <!-- <a href="#" class="logo">
+                <i class="fas fa-map-marked-alt"></i> Jeevasaara Tours & Travels
+            </a> -->
+            <a href="#" class="logo">
+    <img src="Jeevasaara Logo-01.png" alt="Jeevasaara Logo" style="height: 90px; vertical-align: middle;">
+    Jeevasaara Tours & Travels
+</a>
+
+            <div class="nav-links">
+                <a href="#" class="active" data-page="home">Home</a>
+                 <a href="#" data-page="states">Destinations</a>
+                <a href="#" data-page="about">About Us</a>
+               <a href="#" data-page="services">Services</a>
+                <a href="#" data-page="contact">Contact</a>
+            </div>
+            <button class="mobile-menu-btn">
+                <i class="fas fa-bars"></i>
+            </button>
+        </div>
+    </nav>
+
+    <!-- Main Page -->
+    <div id="mainPage">
+        <!-- Header -->
+        <header class="header" id="homeSection">
+            <div class="container">
+                <div class="header-content">
+                   <h1>
+  <span class="highlight-e">E</span>ffortless Travel<br>
+  <span class="highlight-e">E</span>xceptional Service<br>
+  <span class="highlight-e">E</span>xplore India
+</h1>
+
+                    <p>Explore the diverse beauty, rich culture, and breathtaking landscapes of India's most beautiful destinations</p>
+                    <div class="search-bar">
+                        <input type="text" id="searchInput" placeholder="Search for destinations...">
+                        <button id="searchBtn"><i class="fas fa-search"></i> Search</button>
+                    </div>
+                </div>
+            </div>
+        </header>
+        
+        <!-- States Section -->
+        <section class="section states-section" id="statesSection">
+            <div class="container">
+                <div class="section-title">
+                    <h2>Explore By States</h2>
+                    <p>Select a state to discover its districts and famous attractions</p>
+                </div>
+                
+                <div class="states-grid" id="statesGrid">
+                    <!-- State cards will be inserted here by JavaScript -->
+                </div>
+            </div>
+        </section>
+        
+        <!-- About Us Section -->
+        <section class="section about-section" id="aboutSection">
+            <div class="container">
+                <div class="section-title">
+                    <h2>About Us</h2>
+                    <p>Learn more about our travel agency and what we offer</p>
+                </div>
+                
+                <div class="about-content">
+                    <div class="about-text">
+                        <h2>Your Trusted Travel Partner</h2>
+                        <p>Explore India is a premier travel agency dedicated to providing unforgettable travel experiences across the diverse landscapes of India. With over 15 years of experience in the tourism industry, we have helped thousands of travelers discover the beauty and culture of India.</p>
+                        <p>Our team of expert travel consultants are passionate about creating customized itineraries that match your interests, budget, and travel style. Whether you're looking for adventure, relaxation, or cultural immersion, we've got you covered.</p>
+                        
+                        <div class="features">
+                            <div class="feature-item">
+                                <div class="feature-icon">
+                                    <i class="fas fa-award"></i>
+                                </div>
+                                <div class="feature-content">
+                                    <h4>15+ Years Experience</h4>
+                                    <p>Trusted by thousands of happy travelers</p>
+                                </div>
+                            </div>
+                            <div class="feature-item">
+                                <div class="feature-icon">
+                                    <i class="fas fa-map-marked-alt"></i>
+                                </div>
+                                <div class="feature-content">
+                                    <h4>100+ Destinations</h4>
+                                    <p>Across all major states in India</p>
+                                </div>
+                            </div>
+                            <div class="feature-item">
+                                <div class="feature-icon">
+                                    <i class="fas fa-users"></i>
+                                </div>
+                                <div class="feature-content">
+                                    <h4>Expert Guides</h4>
+                                    <p>Local guides with in-depth knowledge</p>
+                                </div>
+                            </div>
+                            <div class="feature-item">
+                                <div class="feature-icon">
+                                    <i class="fas fa-hand-holding-heart"></i>
+                                </div>
+                                <div class="feature-content">
+                                    <h4>24/7 Support</h4>
+                                    <p>We're always here to help you</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="about-image">
+                        <img src="https://images.unsplash.com/photo-1520250497591-112f2f40a3f4?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1470&q=80" alt="Our Team">
+                    </div>
+                </div>
+            </div>
+        </section>
+        
+        <!-- Services Section -->
+        <section class="section services-section" id="servicesSection">
+            <div class="container">
+                <div class="section-title">
+                    <h2>Our Services</h2>
+                    <p>We offer comprehensive travel services to make your journey memorable</p>
+                </div>
+                
+                <div class="services-grid">
+                    <div class="service-card">
+                        <div class="service-icon">
+                            <i class="fas fa-route"></i>
+                        </div>
+                        <h3>Customized Tours</h3>
+                        <p>Tailor-made itineraries designed specifically for your interests and preferences.</p>
+                    </div>
+                    
+                    <div class="service-card">
+                        <div class="service-icon">
+                            <i class="fas fa-hotel"></i>
+                        </div>
+                        <h3>Hotel Bookings</h3>
+                        <p>Best deals on hotels ranging from budget to luxury accommodations.</p>
+                    </div>
+                    
+                    <div class="service-card">
+                        <div class="service-icon">
+                            <i class="fas fa-plane"></i>
+                        </div>
+                        <h3>Transportation</h3>
+                        <p>Air, train and private vehicle bookings for seamless travel.</p>
+                    </div>
+                    
+                    <div class="service-card">
+                        <div class="service-icon">
+                            <i class="fas fa-umbrella-beach"></i>
+                        </div>
+                        <h3>Holiday Packages</h3>
+                        <p>All-inclusive packages for stress-free vacation planning.</p>
+                    </div>
+                    
+                    <div class="service-card">
+                        <div class="service-icon">
+                            <i class="fas fa-hiking"></i>
+                        </div>
+                        <h3>Adventure Tours</h3>
+                        <p>Thrilling adventure activities for adrenaline junkies.</p>
+                    </div>
+                    
+                    <div class="service-card">
+                        <div class="service-icon">
+                            <i class="fas fa-spa"></i>
+                        </div>
+                        <h3>Wellness Retreats</h3>
+                        <p>Rejuvenating Ayurvedic and wellness retreats across India.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+        
+        <!-- Testimonials Section -->
+        <section class="section testimonials-section">
+            <div class="container">
+                <div class="section-title">
+                    <h2>What Our Travelers Say</h2>
+                    <p>Hear from our satisfied customers about their experiences</p>
+                </div>
+                
+                <div class="testimonials-slider">
+                    <div class="testimonial-card">
+                        <div class="testimonial-content">
+                            <p>Explore India planned the perfect 2-week trip through Rajasthan for us. Every detail was taken care of, from the beautiful heritage hotels to the knowledgeable local guides. We especially loved the desert safari in Jaisalmer!</p>
+                        </div>
+                        <div class="testimonial-author">
+                            <div class="author-avatar">
+                                <img src="https://randomuser.me/api/portraits/women/32.jpg" alt="Sarah Johnson">
+                            </div>
+                            <div class="author-info">
+                                <h4>Sarah Johnson</h4>
+                                <p>New York, USA</p>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="testimonial-card">
+                        <div class="testimonial-content">
+                            <p>Our family trip to Kerala was magical thanks to Explore India. The houseboat experience in Alleppey and the tea plantations in Munnar were highlights. The team was always available to help with any requests during our trip.</p>
+                        </div>
+                        <div class="testimonial-author">
+                            <div class="author-avatar">
+                                <img src="https://randomuser.me/api/portraits/men/45.jpg" alt="Michael Chen">
+                            </div>
+                            <div class="author-info">
+                                <h4>Michael Chen</h4>
+                                <p>Toronto, Canada</p>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="testimonial-card">
+                        <div class="testimonial-content">
+                            <p>As a solo female traveler, I felt completely safe and well taken care of during my spiritual journey through Varanasi and Rishikesh. Explore India's female guide in Varanasi was exceptionally knowledgeable.</p>
+                        </div>
+                        <div class="testimonial-author">
+                            <div class="author-avatar">
+                                <img src="https://randomuser.me/api/portraits/women/68.jpg" alt="Emma Rodriguez">
+                            </div>
+                            <div class="author-info">
+                                <h4>Emma Rodriguez</h4>
+                                <p>Madrid, Spain</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+        
+        <!-- Contact Section -->
+        <section class="section contact-section" id="contactSection">
+            <div class="container">
+                <div class="section-title">
+                    <h2>Contact Us</h2>
+                    <p>Get in touch with our travel experts to plan your dream vacation</p>
+                </div>
+                
+                <div class="contact-container">
+                    <div class="contact-info">
+                        <h3>Let's Talk About Your Next Trip</h3>
+                        <p>Have questions about our tours or need help planning your itinerary? Our travel consultants are here to help you create unforgettable travel experiences.</p>
+                        
+                        <div class="contact-details">
+                            <div class="contact-item">
+                                <div class="contact-icon">
+                                    <i class="fas fa-map-marker-alt"></i>
+                                </div>
+                                <div class="contact-text">
+                                    <h4>Our Office</h4>
+                                    <p>123 Travel Street, Mumbai, Maharashtra 400001, India</p>
+                                </div>
+                            </div>
+                            
+                            <div class="contact-item">
+                                <div class="contact-icon">
+                                    <i class="fas fa-phone-alt"></i>
+                                </div>
+                                <div class="contact-text">
+                                    <h4>Call Us</h4>
+                                    <p><a href="tel:+919876543210">+91 98765 43210</a></p>
+                                </div>
+                            </div>
+                            
+                            <div class="contact-item">
+                                <div class="contact-icon">
+                                    <i class="fas fa-envelope"></i>
+                                </div>
+                                <div class="contact-text">
+                                    <h4>Email Us</h4>
+                                    <p><a href="mailto:info@exploreindia.com">info@exploreindia.com</a></p>
+                                </div>
+                            </div>
+                        </div>
+                        
+                        <h3>Follow Us</h3>
+                        <div class="social-links">
+                            <a href="#"><i class="fab fa-facebook-f"></i></a>
+                            <a href="#"><i class="fab fa-twitter"></i></a>
+                            <a href="#"><i class="fab fa-instagram"></i></a>
+                            <a href="#"><i class="fab fa-youtube"></i></a>
+                            <a href="#"><i class="fab fa-pinterest"></i></a>
+                        </div>
+                    </div>
+                    
+                    <div class="contact-form">
+                        <form id="contactForm">
+                            <div class="form-group">
+                                <label for="name">Your Name</label>
+                                <input type="text" id="name" name="name" required>
+                            </div>
+                            
+                            <div class="form-group">
+                                <label for="email">Email Address</label>
+                                <input type="email" id="email" name="email" required>
+                            </div>
+                            
+                            <div class="form-group">
+                                <label for="phone">Phone Number</label>
+                                <input type="tel" id="phone" name="phone">
+                            </div>
+                            
+                            <div class="form-group">
+                                <label for="subject">Subject</label>
+                                <input type="text" id="subject" name="subject" required>
+                            </div>
+                            
+                            <div class="form-group">
+                                <label for="message">Your Message</label>
+                                <textarea id="message" name="message" required></textarea>
+                            </div>
+                            
+                            <button type="submit" class="btn">
+                                <i class="fas fa-paper-plane"></i> Send Message
+                            </button>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </section>
+        
+        <!-- Districts Modal -->
+        <div class="modal" id="districtsModal">
+            <div class="modal-content">
+                <button class="close-modal" id="closeModal">&times;</button>
+                <div class="modal-header">
+                    <h2 id="modalStateName">State Name</h2>
+                    <p>Explore the beautiful districts of this state</p>
+                </div>
+                <div class="districts-grid" id="districtsGrid">
+                    <!-- District cards will be inserted here by JavaScript -->
+                </div>
+            </div>
+        </div>
+        
+        <!-- Footer -->
+        <footer>
+            <div class="container">
+                <div class="footer-content">
+                    <div class="footer-column">
+                        <h3>Explore India</h3>
+                        <p>Your perfect travel companion for discovering India's hidden gems and popular destinations.</p>
+                        <div class="social-links">
+                            <a href="#"><i class="fab fa-facebook-f"></i></a>
+                            <a href="#"><i class="fab fa-twitter"></i></a>
+                            <a href="#"><i class="fab fa-instagram"></i></a>
+                            <a href="#"><i class="fab fa-youtube"></i></a>
+                        </div>
+                    </div>
+                    <div class="footer-column">
+                        <h3>Quick Links</h3>
+                        <ul class="footer-links">
+                            <li><a href="#" data-page="home"><i class="fas fa-chevron-right"></i> Home</a></li>
+                            <li><a href="#" data-page="about"><i class="fas fa-chevron-right"></i> About Us</a></li>
+                            <li><a href="#" data-page="states"><i class="fas fa-chevron-right"></i> Destinations</a></li>
+                            <li><a href="#" data-page="services"><i class="fas fa-chevron-right"></i> Services</a></li>
+                        </ul>
+                    </div>
+                    <div class="footer-column">
+                        <h3>Support</h3>
+                        <ul class="footer-links">
+                            <li><a href="#"><i class="fas fa-chevron-right"></i> FAQ</a></li>
+                            <li><a href="#" data-page="contact"><i class="fas fa-chevron-right"></i> Contact Us</a></li>
+                            <li><a href="#"><i class="fas fa-chevron-right"></i> Privacy Policy</a></li>
+                            <li><a href="#"><i class="fas fa-chevron-right"></i> Terms & Conditions</a></li>
+                        </ul>
+                    </div>
+                    <div class="footer-column">
+                        <h3>Contact Info</h3>
+                        <p><i class="fas fa-map-marker-alt"></i> 123 Travel Street, Mumbai, India</p>
+                        <p><i class="fas fa-phone"></i> +91 9876543210</p>
+                        <p><i class="fas fa-envelope"></i> info@exploreindia.com</p>
+                    </div>
+                </div>
+                <div class="footer-bottom">
+                    <p class="copyright">&copy; 2023 Explore India. All rights reserved.</p>
+                </div>
+            </div>
+        </footer>
+    </div>
+    
+    <!-- District Details Page -->
+    <div id="districtPage" class="district-details">
+        <div class="container">
+            <a href="#" class="back-btn" id="backBtn">
+                <i class="fas fa-arrow-left"></i> Back to States
+            </a>
+            
+            <div class="district-header">
+                <img id="districtHeaderImage" src="" alt="District">
+                <div class="district-header-content">
+                    <h1 id="districtName">District Name</h1>
+                    <p id="districtTagline">Explore the beautiful attractions of this district</p>
+                </div>
+            </div>
+            
+            <div class="district-info">
+                <div class="district-about">
+                    <h2>About <span id="districtNameAbout"></span></h2>
+                    <p id="districtDescription">Loading description...</p>
+                    <p>This beautiful district offers a perfect blend of natural beauty, cultural heritage, and modern amenities. Whether you're looking for adventure, relaxation, or cultural experiences, this district has something for everyone.</p>
+                </div>
+                
+                <div class="district-highlights">
+                    <h3><i class="fas fa-star"></i> Key Highlights</h3>
+                    <div class="highlight-item">
+                        <div class="highlight-icon">
+                            <i class="fas fa-calendar-alt"></i>
+                        </div>
+                        <div class="highlight-content">
+                            <h4>Best Time to Visit</h4>
+                            <p id="bestTime">October to March</p>
+                        </div>
+                    </div>
+                    <div class="highlight-item">
+                        <div class="highlight-icon">
+                            <i class="fas fa-utensils"></i>
+                        </div>
+                        <div class="highlight-content">
+                            <h4>Famous For</h4>
+                            <p id="famousFor">Local cuisine, historical sites</p>
+                        </div>
+                    </div>
+                    <div class="highlight-item">
+                        <div class="highlight-icon">
+                            <i class="fas fa-language"></i>
+                        </div>
+                        <div class="highlight-content">
+                            <h4>Languages</h4>
+                            <p id="languages">Local language, Hindi, English</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="attractions-section">
+                <h2>Top Attractions</h2>
+                <div class="attractions-grid" id="attractionsGrid">
+                    <!-- Attraction cards will be inserted here by JavaScript -->
+                </div>
+            </div>
+            
+            <div class="gallery-section">
+                <h2>Gallery</h2>
+                <div class="gallery-grid" id="galleryGrid">
+                    <!-- Gallery images will be inserted here by JavaScript -->
+                </div>
+            </div>
+            
+            <div class="how-to-reach">
+                <h2>How to Reach</h2>
+                <div class="transport-options">
+                    <div class="transport-card">
+                        <h4><i class="fas fa-plane"></i> By Air</h4>
+                        <p>The nearest airport is <span id="airport">City Airport</span>, located about <span id="airportDistance">30 km</span> from the main city.</p>
+                    </div>
+                    <div class="transport-card">
+                        <h4><i class="fas fa-train"></i> By Train</h4>
+                        <p>The district is well connected by rail with <span id="railwayStations">3 major railway stations</span> serving the area.</p>
+                    </div>
+                    <div class="transport-card">
+                        <h4><i class="fas fa-bus"></i> By Road</h4>
+                        <p>Excellent road connectivity with state and national highways passing through the district.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+        
+        <footer>
+            <div class="container">
+                <div class="footer-content">
+                    <div class="footer-column">
+                        <h3>Explore India</h3>
+                        <p>Your perfect travel companion for discovering India's hidden gems and popular destinations.</p>
+                        <div class="social-links">
+                            <a href="#"><i class="fab fa-facebook-f"></i></a>
+                            <a href="#"><i class="fab fa-twitter"></i></a>
+                            <a href="#"><i class="fab fa-instagram"></i></a>
+                            <a href="#"><i class="fab fa-youtube"></i></a>
+                        </div>
+                    </div>
+                    <div class="footer-column">
+                        <h3>Quick Links</h3>
+                        <ul class="footer-links">
+                            <li><a href="#" data-page="home"><i class="fas fa-chevron-right"></i> Home</a></li>
+                            <li><a href="#" data-page="about"><i class="fas fa-chevron-right"></i> About Us</a></li>
+                            <li><a href="#" data-page="states"><i class="fas fa-chevron-right"></i> Destinations</a></li>
+                            <li><a href="#" data-page="services"><i class="fas fa-chevron-right"></i> Services</a></li>
+                        </ul>
+                    </div>
+                    <div class="footer-column">
+                        <h3>Support</h3>
+                        <ul class="footer-links">
+                            <li><a href="#"><i class="fas fa-chevron-right"></i> FAQ</a></li>
+                            <li><a href="#" data-page="contact"><i class="fas fa-chevron-right"></i> Contact Us</a></li>
+                            <li><a href="#"><i class="fas fa-chevron-right"></i> Privacy Policy</a></li>
+                            <li><a href="#"><i class="fas fa-chevron-right"></i> Terms & Conditions</a></li>
+                        </ul>
+                    </div>
+                    <div class="footer-column">
+                        <h3>Contact Info</h3>
+                        <p><i class="fas fa-map-marker-alt"></i> 123 Travel Street, Mumbai, India</p>
+                        <p><i class="fas fa-phone"></i> +91 9876543210</p>
+                        <p><i class="fas fa-envelope"></i> info@exploreindia.com</p>
+                    </div>
+                </div>
+                <div class="footer-bottom">
+                    <p class="copyright">&copy; 2023 Explore India. All rights reserved.</p>
+                </div>
+            </div>
+        </footer>
+    </div>
+    
+    <!-- Search Results Page -->
+    <div id="searchResults" class="search-results">
+        <div class="container">
+            <a href="#" class="back-btn" id="backFromSearchBtn">
+                <i class="fas fa-arrow-left"></i> Back to Home
+            </a>
+            
+            <div class="search-results-container">
+                <h2>Search Results for "<span id="searchQuery"></span>"</h2>
+                
+                <div class="search-results-grid" id="searchResultsGrid">
+                    <!-- Search results will be inserted here by JavaScript -->
+                </div>
+                
+                <div class="no-results" id="noResults" style="display: none;">
+                    <i class="fas fa-search"></i>
+                    <h3>No Results Found</h3>
+                    <p>We couldn't find any destinations matching your search. Please try a different search term.</p>
+                    <a href="#" class="btn" id="exploreAllBtn">
+                        <i class="fas fa-compass"></i> Explore All Destinations
+                    </a>
+                </div>
+            </div>
+        </div>
+        
+        <footer>
+            <div class="container">
+                <div class="footer-content">
+                    <div class="footer-column">
+                        <h3>Explore India</h3>
+                        <p>Your perfect travel companion for discovering India's hidden gems and popular destinations.</p>
+                        <div class="social-links">
+                            <a href="#"><i class="fab fa-facebook-f"></i></a>
+                            <a href="#"><i class="fab fa-twitter"></i></a>
+                            <a href="#"><i class="fab fa-instagram"></i></a>
+                            <a href="#"><i class="fab fa-youtube"></i></a>
+                        </div>
+                    </div>
+                    <div class="footer-column">
+                        <h3>Quick Links</h3>
+                        <ul class="footer-links">
+                            <li><a href="#" data-page="home"><i class="fas fa-chevron-right"></i> Home</a></li>
+                            <li><a href="#" data-page="about"><i class="fas fa-chevron-right"></i> About Us</a></li>
+                            <li><a href="#" data-page="states"><i class="fas fa-chevron-right"></i> Destinations</a></li>
+                            <li><a href="#" data-page="services"><i class="fas fa-chevron-right"></i> Services</a></li>
+                        </ul>
+                    </div>
+                    <div class="footer-column">
+                        <h3>Support</h3>
+                        <ul class="footer-links">
+                            <li><a href="#"><i class="fas fa-chevron-right"></i> FAQ</a></li>
+                            <li><a href="#" data-page="contact"><i class="fas fa-chevron-right"></i> Contact Us</a></li>
+                            <li><a href="#"><i class="fas fa-chevron-right"></i> Privacy Policy</a></li>
+                            <li><a href="#"><i class="fas fa-chevron-right"></i> Terms & Conditions</a></li>
+                        </ul>
+                    </div>
+                    <div class="footer-column">
+                        <h3>Contact Info</h3>
+                        <p><i class="fas fa-map-marker-alt"></i> 123 Travel Street, Mumbai, India</p>
+                        <p><i class="fas fa-phone"></i> +91 9876543210</p>
+                        <p><i class="fas fa-envelope"></i> info@exploreindia.com</p>
+                    </div>
+                </div>
+                <div class="footer-bottom">
+                    <p class="copyright">&copy; 2023 Explore India. All rights reserved.</p>
+                </div>
+            </div>
+        </footer>
+    </div>
+    
+    <script>
+        // Enhanced State data with districts and attractions
+        const statesData = [
+            {
+                name: "Tamil Nadu",
+                description: "Land of ancient temples, rich culture, and beautiful hill stations. Tamil Nadu boasts a rich cultural heritage dating back thousands of years.",
+                image: "tamilnadu.webp",
+                districts: [
+                    {
+                        name: "Chennai",
+                        image: "Chennai.jpg",
+                        attractions: ["Marina Beach", "Kapaleeshwarar Temple", "San Thome Basilica", "Government Museum"],
+                        description: "Chennai, the capital of Tamil Nadu, is a bustling metropolis that beautifully blends tradition and modernity. Known as the 'Gateway to South India', it's famous for its Marina Beach, temples, and filter coffee.",
+                        bestTime: "November to February",
+                        famousFor: "Beaches, temples, Carnatic music, filter coffee",
+                        languages: "Tamil, English",
+                        airport: "Chennai International Airport",
+                        airportDistance: "7 km from city center",
+                        railwayStations: "Chennai Central, Chennai Egmore",
+                        gallery: [
+                            "https://images.unsplash.com/photo-1581852017103-68e8115e1e51?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1470&q=80",
+                            "https://images.unsplash.com/photo-1580337268230-5910e870f424?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1470&q=80",
+                            "https://images.unsplash.com/photo-1585506942812-0b7c3a974b1a?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1374&q=80",
+                            "https://images.unsplash.com/photo-1529257414772-1960b7bea4eb?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1470&q=80"
+                        ],
+                        attractionsDetails: [
+                            {
+                                name: "Marina Beach",
+                                image: "marina.jpeg",
+                                description: "Marina Beach is a natural urban beach along the Bay of Bengal. It's the longest natural urban beach in the country and the second longest in the world."
+                            },
+                            {
+                                name: "Kapaleeshwarar Temple",
+                                image: "https://images.unsplash.com/photo-1585506942812-0b7c3a974b1a?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1374&q=80",
+                                description: "A temple of Shiva located in Mylapore. The temple's form dates back to the 7th century CE but was rebuilt in the 16th century by the Vijayanagar kings."
+                            },
+                            {
+                                name: "San Thome Basilica",
+                                image: "https://images.unsplash.com/photo-1529257414772-1960b7bea4eb?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1470&q=80",
+                                description: "A Roman Catholic minor basilica built over the tomb of Saint Thomas, one of the twelve apostles of Jesus. It's an important pilgrimage site for Christians."
+                            }
+                        ]
+                    },
+                    {
+                        name: "Madurai",
+                        image: "madurai.jpg",
+                        attractions: ["Meenakshi Amman Temple", "Thirumalai Nayakkar Palace", "Gandhi Memorial Museum", "Vaigai Dam"],
+                        description: "Madurai is one of the oldest continuously inhabited cities in the world, known as the 'Athens of the East'. It's famous for the magnificent Meenakshi Amman Temple and rich cultural heritage.",
+                        bestTime: "October to March",
+                        famousFor: "Meenakshi Temple, jasmine flowers, cultural heritage",
+                        languages: "Tamil, English",
+                        airport: "Madurai International Airport",
+                        airportDistance: "12 km from city center",
+                        railwayStations: "Madurai Junction",
+                        gallery: [
+                            "https://images.unsplash.com/photo-1585506942812-0b7c3a974b1a?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1374&q=80",
+                            "https://images.unsplash.com/photo-1587474260584-136574528ed5?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1470&q=80",
+                            "https://images.unsplash.com/photo-1581852017103-68e8115e1e51?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1470&q=80",
+                            "https://images.unsplash.com/photo-1580337268230-5910e870f424?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1470&q=80"
+                        ],
+                        attractionsDetails: [
+                            {
+                                name: "Meenakshi Amman Temple",
+                                image: "https://images.unsplash.com/photo-1587474260584-136574528ed5?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1470&q=80",
+                                description: "A historic Hindu temple dedicated to Parvati (Meenakshi) and Shiva (Sundareswarar). The temple is famous for its 14 colorful gopurams (gateway towers) covered with thousands of stone statues."
+                            },
+                            {
+                                name: "Thirumalai Nayakkar Palace",
+                                image: "https://images.unsplash.com/photo-1581852017103-68e8115e1e51?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1470&q=80",
+                                description: "A 17th-century palace built by King Thirumalai Nayak. The palace is a classic fusion of Dravidian and Islamic styles of architecture."
+                            },
+                            {
+                                name: "Gandhi Memorial Museum",
+                                image: "https://images.unsplash.com/photo-1580337268230-5910e870f424?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1470&q=80",
+                                description: "A museum established in 1959 that showcases the life and work of Mahatma Gandhi. It houses a gallery of relics, photographs and illustrations related to Gandhi and the freedom struggle."
+                            }
+                        ]
+                    },
+                    {
+                        name: "Coimbatore",
+                        image: "coimbatore.jpg",
+                        attractions: ["Marudhamalai Temple", "Black Thunder Water Park", "Siruvani Waterfalls", "VOC Park"],
+                        description: "Coimbatore, known as the 'Manchester of South India', is a major industrial city surrounded by mountains. It's the gateway to the Nilgiris and a hub for textiles and engineering industries.",
+                        bestTime: "September to March",
+                        famousFor: "Textile industry, engineering, educational institutions",
+                        languages: "Tamil, English",
+                        airport: "Coimbatore International Airport",
+                        airportDistance: "10 km from city center",
+                        railwayStations: "Coimbatore Junction, Coimbatore North",
+                        gallery: [
+                            "https://images.unsplash.com/photo-1631538109912-6a2e1a6167d0?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1470&q=80",
+                            "https://images.unsplash.com/photo-1587474260584-136574528ed5?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1470&q=80",
+                            "https://images.unsplash.com/photo-1581852017103-68e8115e1e51?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1470&q=80",
+                            "https://images.unsplash.com/photo-1580337268230-5910e870f424?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1470&q=80"
+                        ],
+                        attractionsDetails: [
+                            {
+                                name: "Marudhamalai Temple",
+                                image: "https://images.unsplash.com/photo-1587474260584-136574528ed5?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1470&q=80",
+                                description: "A famous hill temple dedicated to Lord Murugan, located about 12 km from Coimbatore. The temple is situated on a hill and offers panoramic views of the city."
+                            },
+                            {
+                                name: "Black Thunder Water Park",
+                                image: "https://images.unsplash.com/photo-1581852017103-68e8115e1e51?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1470&q=80",
+                                description: "One of the largest water theme parks in India, located about 40 km from Coimbatore. It features numerous water rides, wave pools, and amusement park attractions."
+                            },
+                            {
+                                name: "Siruvani Waterfalls",
+                                image: "https://images.unsplash.com/photo-1580337268230-5910e870f424?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1470&q=80",
+                                description: "A beautiful waterfall located about 37 km from Coimbatore, known for its sweet-tasting water and scenic surroundings. The area is surrounded by dense forests."
+                            }
+                        ]
+                    }
+                ]
+            },
+            {
+                name: "Kerala",
+                description: "God's Own Country, known for its backwaters, beaches, and lush greenery. Kerala is famous for its Ayurvedic treatments and houseboat cruises.",
+                image: "kerala.jpeg",
+                districts: [
+                    {
+                        name: "Munnar",
+                        image: "munnar.png",
+                        attractions: ["Eravikulam National Park", "Tea Gardens", "Mattupetty Dam", "Echo Point"],
+                        description: "Munnar is a picturesque hill station famous for its sprawling tea plantations, cool climate, and misty hills. It was once the summer resort of the British government in South India.",
+                        bestTime: "September to May",
+                        famousFor: "Tea plantations, scenic beauty, cool climate",
+                        languages: "Malayalam, English",
+                        airport: "Cochin International Airport",
+                        airportDistance: "110 km from Munnar",
+                        railwayStations: "Aluva, Ernakulam",
+                        gallery: [
+                            "https://images.unsplash.com/photo-1583417319070-4a69db38a482?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1470&q=80",
+                            "https://images.unsplash.com/photo-1585322338293-54a1d5885a1d?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1470&q=80",
+                            "https://images.unsplash.com/photo-1583417319070-4a69db38a482?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1470&q=80",
+                            "https://images.unsplash.com/photo-1585322338293-54a1d5885a1d?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1470&q=80"
+                        ],
+                        attractionsDetails: [
+                            {
+                                name: "Eravikulam National Park",
+                                image: "https://images.unsplash.com/photo-1585322338293-54a1d5885a1d?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1470&q=80",
+                                description: "A protected area that's home to the endangered Nilgiri Tahr. The park offers breathtaking views of rolling grasslands and shola forests."
+                            },
+                            {
+                                name: "Tea Gardens",
+                                image: "https://images.unsplash.com/photo-1583417319070-4a69db38a482?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1470&q=80",
+                                description: "Munnar is surrounded by vast tea plantations that create a spectacular landscape. Visitors can tour tea factories to see the tea-making process."
+                            },
+                            {
+                                name: "Mattupetty Dam",
+                                image: "https://images.unsplash.com/photo-1583417319070-4a69db38a482?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1470&q=80",
+                                description: "A concrete gravity dam built on the Mattupetty River, known for its scenic beauty and the Indo-Swiss livestock project nearby."
+                            }
+                        ]
+                    },
+                    {
+                        name: "Alleppey",
+                        image: "alleppey.jpg",
+                        attractions: ["Alappuzha Beach", "Kuttanad Backwaters", "Krishnapuram Palace", "Houseboat Cruise"],
+                        description: "Alleppey, also known as Alappuzha, is famous for its backwaters, beaches, and houseboat cruises. It's often called the 'Venice of the East' due to its intricate network of canals.",
+                        bestTime: "November to February",
+                        famousFor: "Backwaters, houseboats, beaches",
+                        languages: "Malayalam, English",
+                        airport: "Cochin International Airport",
+                        airportDistance: "85 km from Alleppey",
+                        railwayStations: "Alappuzha",
+                        gallery: [
+                            "https://images.unsplash.com/photo-1583417319070-4a69db38a482?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1470&q=80",
+                            "https://images.unsplash.com/photo-1585322338293-54a1d5885a1d?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1470&q=80",
+                            "https://images.unsplash.com/photo-1583417319070-4a69db38a482?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1470&q=80",
+                            "https://images.unsplash.com/photo-1585322338293-54a1d5885a1d?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1470&q=80"
+                        ],
+                        attractionsDetails: [
+                            {
+                                name: "Houseboat Cruise",
+                                image: "https://images.unsplash.com/photo-1585322338293-54a1d5885a1d?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1470&q=80",
+                                description: "A cruise on traditional Kerala houseboats (kettuvallams) through the backwaters is the highlight of any visit to Alleppey. These floating cottages offer a unique way to experience rural Kerala life."
+                            },
+                            {
+                                name: "Alappuzha Beach",
+                                image: "https://images.unsplash.com/photo-1583417319070-4a69db38a482?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1470&q=80",
+                                description: "A beautiful beach with a 150-year-old pier extending into the sea. The beach is famous for its lighthouse and the annual Nehru Trophy Boat Race."
+                            },
+                            {
+                                name: "Kuttanad Backwaters",
+                                image: "https://images.unsplash.com/photo-1583417319070-4a69db38a482?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1470&q=80",
+                                description: "Known as the 'Rice Bowl of Kerala', this region is one of the few places in the world where farming is done below sea level. The backwaters offer stunning views of rural Kerala life."
+                            }
+                        ]
+                    },
+                    {
+                        name: "Kochi",
+                        image: "kochi.jpeg",
+                        attractions: ["Fort Kochi", "Chinese Fishing Nets", "Jewish Synagogue", "Mattancherry Palace"],
+                        description: "Kochi, also known as Cochin, is a vibrant port city with a rich history influenced by Portuguese, Dutch, and British colonial rule. It's known for its spice markets, colonial architecture, and cultural diversity.",
+                        bestTime: "October to March",
+                        famousFor: "Colonial history, spice trade, cultural diversity",
+                        languages: "Malayalam, English",
+                        airport: "Cochin International Airport",
+                        airportDistance: "25 km from city center",
+                        railwayStations: "Ernakulam Junction, Ernakulam Town",
+                        gallery: [
+                            "https://images.unsplash.com/photo-1585322338293-54a1d5885a1d?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1470&q=80",
+                            "https://images.unsplash.com/photo-1583417319070-4a69db38a482?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1470&q=80",
+                            "https://images.unsplash.com/photo-1585322338293-54a1d5885a1d?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1470&q=80",
+                            "https://images.unsplash.com/photo-1583417319070-4a69db38a482?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1470&q=80"
+                        ],
+                        attractionsDetails: [
+                            {
+                                name: "Chinese Fishing Nets",
+                                image: "https://images.unsplash.com/photo-1583417319070-4a69db38a482?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1470&q=80",
+                                description: "Iconic fishing nets introduced by Chinese traders in the 14th century. These cantilevered nets are a symbol of Kochi and offer a picturesque sight at sunset."
+                            },
+                            {
+                                name: "Fort Kochi",
+                                image: "https://images.unsplash.com/photo-1585322338293-54a1d5885a1d?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1470&q=80",
+                                description: "A charming neighborhood with colonial-era buildings, art galleries, and cafes. The area reflects Kochi's multicultural heritage with its European-style houses and churches."
+                            },
+                            {
+                                name: "Jewish Synagogue",
+                                image: "https://images.unsplash.com/photo-1583417319070-4a69db38a482?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1470&q=80",
+                                description: "The oldest active synagogue in the Commonwealth, built in 1568. It features beautiful hand-painted Chinese tiles and Belgian chandeliers."
+                            }
+                        ]
+                    }
+                ]
+            },
+            {
+                name: "Pondicherry",
+                description: "The French Riviera of the East, known for its serene beaches, colonial architecture, and spiritual vibe. Pondicherry offers a perfect blend of French charm and Indian culture.",
+                image: "pondicherry.jpg",
+                districts: [
+                    {
+                        name: "Jaipur",
+                        image: "https://images.unsplash.com/photo-1532375810709-75b1da00537c?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1470&q=80",
+                        attractions: ["Hawa Mahal", "Amber Fort", "City Palace", "Jantar Mantar"],
+                        description: "Jaipur, the Pink City, is the capital of Rajasthan known for its stunning architecture, vibrant markets, and rich history. It's part of the Golden Triangle tourist circuit.",
+                        bestTime: "October to March",
+                        famousFor: "Forts, palaces, handicrafts, jewelry",
+                        languages: "Hindi, Rajasthani, English",
+                        airport: "Jaipur International Airport",
+                        airportDistance: "12 km from city center",
+                        railwayStations: "Jaipur Junction",
+                        gallery: [
+                            "https://images.unsplash.com/photo-1532375810709-75b1da00537c?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1470&q=80",
+                            "https://images.unsplash.com/photo-1532375810709-75b1da00537c?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1470&q=80",
+                            "https://images.unsplash.com/photo-1532375810709-75b1da00537c?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1470&q=80",
+                            "https://images.unsplash.com/photo-1532375810709-75b1da00537c?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1470&q=80"
+                        ],
+                        attractionsDetails: [
+                            {
+                                name: "Hawa Mahal",
+                                image: "https://images.unsplash.com/photo-1532375810709-75b1da00537c?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1470&q=80",
+                                description: "The iconic 'Palace of Winds' with its honeycomb structure was built in 1799 to allow royal ladies to observe street festivals without being seen."
+                            },
+                            {
+                                name: "Amber Fort",
+                                image: "https://images.unsplash.com/photo-1532375810709-75b1da00537c?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1470&q=80",
+                                description: "A magnificent fort-palace complex built in red sandstone and marble, located on a hill overlooking Maota Lake. The fort is known for its artistic Hindu elements."
+                            },
+                            {
+                                name: "City Palace",
+                                image: "https://images.unsplash.com/photo-1532375810709-75b1da00537c?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1470&q=80",
+                                description: "A royal residence with museums showcasing royal costumes, arms, and artifacts. The palace complex includes the Chandra Mahal and Mubarak Mahal."
+                            }
+                        ]
+                    },
+                    {
+                        name: "Udaipur",
+                        image: "https://images.unsplash.com/photo-1532375810709-75b1da00537c?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1470&q=80",
+                        attractions: ["Lake Pichola", "City Palace", "Jag Mandir", "Sajjangarh (Monsoon Palace)"],
+                        description: "Udaipur, the City of Lakes, is known for its beautiful lakes, palaces, and romantic ambiance. It's often called the 'Venice of the East' and is a popular wedding destination.",
+                        bestTime: "September to March",
+                        famousFor: "Lakes, palaces, romantic getaways",
+                        languages: "Hindi, Rajasthani, English",
+                        airport: "Maharana Pratap Airport",
+                        airportDistance: "22 km from city center",
+                        railwayStations: "Udaipur City",
+                        gallery: [
+                            "https://images.unsplash.com/photo-1532375810709-75b1da00537c?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1470&q=80",
+                            "https://images.unsplash.com/photo-1532375810709-75b1da00537c?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1470&q=80",
+                            "https://images.unsplash.com/photo-1532375810709-75b1da00537c?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1470&q=80",
+                            "https://images.unsplash.com/photo-1532375810709-75b1da00537c?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1470&q=80"
+                        ],
+                        attractionsDetails: [
+                            {
+                                name: "Lake Pichola",
+                                image: "https://images.unsplash.com/photo-1532375810709-75b1da00537c?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1470&q=80",
+                                description: "An artificial freshwater lake created in 1362, featuring several islands with palaces. Boat rides on the lake offer spectacular views of the City Palace and surrounding hills."
+                            },
+                            {
+                                name: "City Palace",
+                                image: "https://images.unsplash.com/photo-1532375810709-75b1da00537c?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1470&q=80",
+                                description: "A majestic palace complex on the banks of Lake Pichola, built over nearly 400 years. The palace combines Rajasthani and Mughal architectural styles and houses museums and luxury hotels."
+                            },
+                            {
+                                name: "Jag Mandir",
+                                image: "https://images.unsplash.com/photo-1532375810709-75b1da00537c?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1470&q=80",
+                                description: "A beautiful island palace in Lake Pichola, built in the 17th century. The palace features beautiful gardens, courtyards, and offers panoramic views of the lake and city."
+                            }
+                        ]
+                    },
+                    {
+                        name: "Jaisalmer",
+                        image: "https://images.unsplash.com/photo-1532375810709-75b1da00537c?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1470&q=80",
+                        attractions: ["Jaisalmer Fort", "Sam Sand Dunes", "Patwon Ki Haveli", "Desert Safari"],
+                        description: "Jaisalmer, the Golden City, is located in the heart of the Thar Desert. Known for its golden sandstone architecture and desert culture, it's a gateway to desert adventures.",
+                        bestTime: "October to March",
+                        famousFor: "Desert, golden fort, camel safaris",
+                        languages: "Hindi, Rajasthani, English",
+                        airport: "Jaisalmer Airport",
+                        airportDistance: "17 km from city center",
+                        railwayStations: "Jaisalmer",
+                        gallery: [
+                            "https://images.unsplash.com/photo-1532375810709-75b1da00537c?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1470&q=80",
+                            "https://images.unsplash.com/photo-1532375810709-75b1da00537c?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1470&q=80",
+                            "https://images.unsplash.com/photo-1532375810709-75b1da00537c?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1470&q=80",
+                            "https://images.unsplash.com/photo-1532375810709-75b1da00537c?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1470&q=80"
+                        ],
+                        attractionsDetails: [
+                            {
+                                name: "Jaisalmer Fort",
+                                image: "https://images.unsplash.com/photo-1532375810709-75b1da00537c?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1470&q=80",
+                                description: "A living fort with about 3,000 people residing within its walls. Built in 1156, the fort is made of yellow sandstone that glows golden in sunlight, giving the city its nickname."
+                            },
+                            {
+                                name: "Sam Sand Dunes",
+                                image: "https://images.unsplash.com/photo-1532375810709-75b1da00537c?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1470&q=80",
+                                description: "The most popular dunes for desert safaris, located about 40 km from Jaisalmer. Visitors can enjoy camel rides, jeep safaris, and cultural performances under the stars."
+                            },
+                            {
+                                name: "Patwon Ki Haveli",
+                                image: "https://images.unsplash.com/photo-1532375810709-75b1da00537c?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1470&q=80",
+                                description: "A cluster of five havelis (mansions) built by wealthy merchants in the 19th century. The havelis feature intricate carvings, beautiful jharokhas (balconies), and frescoes."
+                            }
+                        ]
+                    }
+                ]
+            },
+            {
+                name: "Goa",
+                description: "India's beach paradise, known for its sandy shores, nightlife, and Portuguese heritage. Goa offers a perfect mix of relaxation and adventure.",
+                image: "goa.jpg",
+                districts: [
+                    {
+                        name: "North Goa",
+                        image: "https://images.unsplash.com/photo-1544551763-46a013bb70d5?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1470&q=80",
+                        attractions: ["Calangute Beach", "Fort Aguada", "Anjuna Flea Market", "Chapora Fort"],
+                        description: "North Goa is known for its vibrant beaches, bustling nightlife, and water sports. It's the more commercial and touristy part of Goa with a lively atmosphere.",
+                        bestTime: "November to February",
+                        famousFor: "Beaches, nightlife, water sports",
+                        languages: "Konkani, English, Hindi",
+                        airport: "Dabolim Airport",
+                        airportDistance: "40 km from Calangute",
+                        railwayStations: "Thivim",
+                        gallery: [
+                            "https://images.unsplash.com/photo-1544551763-46a013bb70d5?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1470&q=80",
+                            "https://images.unsplash.com/photo-1544551763-46a013bb70d5?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1470&q=80",
+                            "https://images.unsplash.com/photo-1544551763-46a013bb70d5?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1470&q=80",
+                            "https://images.unsplash.com/photo-1544551763-46a013bb70d5?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1470&q=80"
+                        ],
+                        attractionsDetails: [
+                            {
+                                name: "Calangute Beach",
+                                image: "https://images.unsplash.com/photo-1544551763-46a013bb70d5?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1470&q=80",
+                                description: "Known as the 'Queen of Beaches', Calangute is Goa's largest beach and most popular tourist destination. It offers water sports, shacks, and a vibrant atmosphere."
+                            },
+                            {
+                                name: "Fort Aguada",
+                                image: "https://images.unsplash.com/photo-1544551763-46a013bb70d5?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1470&q=80",
+                                description: "A well-preserved 17th-century Portuguese fort overlooking the Arabian Sea. The fort has a lighthouse and offers panoramic views of the coastline."
+                            },
+                            {
+                                name: "Anjuna Flea Market",
+                                image: "https://images.unsplash.com/photo-1544551763-46a013bb70d5?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1470&q=80",
+                                description: "A famous weekly market held every Wednesday where vendors sell clothes, jewelry, handicrafts, and more. The market has a hippie vibe with live music and food stalls."
+                            }
+                        ]
+                    },
+                    {
+                        name: "South Goa",
+                        image: "https://images.unsplash.com/photo-1544551763-46a013bb70d5?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1470&q=80",
+                        attractions: ["Palolem Beach", "Colva Beach", "Basilica of Bom Jesus", "Dudhsagar Falls"],
+                        description: "South Goa is more serene and less crowded than North Goa, with pristine beaches, luxury resorts, and historic churches. It's ideal for those seeking peace and relaxation.",
+                        bestTime: "November to February",
+                        famousFor: "Secluded beaches, heritage churches, nature",
+                        languages: "Konkani, English, Hindi",
+                        airport: "Dabolim Airport",
+                        airportDistance: "25 km from Margao",
+                        railwayStations: "Madgaon",
+                        gallery: [
+                            "https://images.unsplash.com/photo-1544551763-46a013bb70d5?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1470&q=80",
+                            "https://images.unsplash.com/photo-1544551763-46a013bb70d5?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1470&q=80",
+                            "https://images.unsplash.com/photo-1544551763-46a013bb70d5?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1470&q=80",
+                            "https://images.unsplash.com/photo-1544551763-46a013bb70d5?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1470&q=80"
+                        ],
+                        attractionsDetails: [
+                            {
+                                name: "Palolem Beach",
+                                image: "https://images.unsplash.com/photo-1544551763-46a013bb70d5?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1470&q=80",
+                                description: "A crescent-shaped beach with calm waters, surrounded by coconut palms. Known for its scenic beauty, dolphin spotting trips, and beach huts."
+                            },
+                            {
+                                name: "Basilica of Bom Jesus",
+                                image: "https://images.unsplash.com/photo-1544551763-46a013bb70d5?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1470&q=80",
+                                description: "A UNESCO World Heritage Site that houses the mortal remains of St. Francis Xavier. The church is a fine example of Baroque architecture in India."
+                            },
+                            {
+                                name: "Dudhsagar Falls",
+                                image: "https://images.unsplash.com/photo-1544551763-46a013bb70d5?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1470&q=80",
+                                description: "A spectacular four-tiered waterfall on the Mandovi River, located on the Goa-Karnataka border. The falls are surrounded by lush forests and are accessible by jeep safari."
+                            }
+                        ]
+                    },
+                    {
+                        name: "Panaji",
+                        image: "https://images.unsplash.com/photo-1544551763-46a013bb70d5?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1470&q=80",
+                        attractions: ["Fontainhas", "Dona Paula", "Miramar Beach", "Church of Our Lady of the Immaculate Conception"],
+                        description: "Panaji (Panjim) is Goa's capital, known for its Portuguese-style architecture, relaxed pace, and riverside location. The city offers a blend of heritage and modernity.",
+                        bestTime: "October to March",
+                        famousFor: "Portuguese heritage, riverside charm, food",
+                        languages: "Konkani, English, Hindi",
+                        airport: "Dabolim Airport",
+                        airportDistance: "30 km from Panaji",
+                        railwayStations: "Karmali",
+                        gallery: [
+                            "https://images.unsplash.com/photo-1544551763-46a013bb70d5?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1470&q=80",
+                            "https://images.unsplash.com/photo-1544551763-46a013bb70d5?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1470&q=80",
+                            "https://images.unsplash.com/photo-1544551763-46a013bb70d5?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1470&q=80",
+                            "https://images.unsplash.com/photo-1544551763-46a013bb70d5?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1470&q=80"
+                        ],
+                        attractionsDetails: [
+                            {
+                                name: "Fontainhas",
+                                image: "https://images.unsplash.com/photo-1544551763-46a013bb70d5?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1470&q=80",
+                                description: "Panaji's Latin Quarter, with narrow winding streets and colorful Portuguese-style houses. The area has a distinct Mediterranean feel with bakeries, cafes, and art galleries."
+                            },
+                            {
+                                name: "Dona Paula",
+                                image: "https://images.unsplash.com/photo-1544551763-46a013bb70d5?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1470&q=80",
+                                description: "A scenic viewpoint where the Mandovi and Zuari rivers meet the Arabian Sea. The area has a jetty, gardens, and is associated with a romantic local legend."
+                            },
+                            {
+                                name: "Church of Our Lady of the Immaculate Conception",
+                                image: "https://images.unsplash.com/photo-1544551763-46a013bb70d5?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1470&q=80",
+                                description: "A beautiful whitewashed church built in 1541, featuring a grand Baroque-style staircase and a prominent clock tower. It's one of Panaji's most recognizable landmarks."
+                            }
+                        ]
+                    }
+                ]
+            }
+        ];
+
+        // DOM Elements
+        const mainPage = document.getElementById('mainPage');
+        const districtPage = document.getElementById('districtPage');
+        const searchResults = document.getElementById('searchResults');
+        const statesGrid = document.getElementById('statesGrid');
+        const districtsModal = document.getElementById('districtsModal');
+        const districtsGrid = document.getElementById('districtsGrid');
+        const modalStateName = document.getElementById('modalStateName');
+        const closeModal = document.getElementById('closeModal');
+        const backBtn = document.getElementById('backBtn');
+        const backFromSearchBtn = document.getElementById('backFromSearchBtn');
+        const exploreAllBtn = document.getElementById('exploreAllBtn');
+        const searchInput = document.getElementById('searchInput');
+        const searchBtn = document.getElementById('searchBtn');
+        const searchQuery = document.getElementById('searchQuery');
+        const searchResultsGrid = document.getElementById('searchResultsGrid');
+        const noResults = document.getElementById('noResults');
+        const navLinks = document.querySelectorAll('.nav-links a');
+        const mobileMenuBtn = document.querySelector('.mobile-menu-btn');
+        const navLinksContainer = document.querySelector('.nav-links');
+        
+        // District page elements
+        const districtHeaderImage = document.getElementById('districtHeaderImage');
+        const districtName = document.getElementById('districtName');
+        const districtTagline = document.getElementById('districtTagline');
+        const districtNameAbout = document.getElementById('districtNameAbout');
+        const districtDescription = document.getElementById('districtDescription');
+        const bestTime = document.getElementById('bestTime');
+        const famousFor = document.getElementById('famousFor');
+        const languages = document.getElementById('languages');
+        const airport = document.getElementById('airport');
+        const airportDistance = document.getElementById('airportDistance');
+        const railwayStations = document.getElementById('railwayStations');
+        const attractionsGrid = document.getElementById('attractionsGrid');
+        const galleryGrid = document.getElementById('galleryGrid');
+        
+        // Current state and district
+        let currentState = null;
+        let currentDistrict = null;
+        
+        // Initialize the page
+        function init() {
+            renderStates();
+            setupEventListeners();
+            
+            // Check if there's a hash in the URL for direct district access
+            if (window.location.hash) {
+                const hash = window.location.hash.substring(1);
+                const parts = hash.split('-');
+                if (parts.length === 2 && parts[0] === 'district') {
+                    const districtName = parts[1];
+                    openDistrictPageByName(districtName);
+                }
+            }
+        }
+        
+        // Render all states
+        function renderStates() {
+            statesGrid.innerHTML = '';
+            statesData.forEach(state => {
+                const stateCard = document.createElement('div');
+                stateCard.className = 'state-card';
+                stateCard.innerHTML = `
+                    <div class="state-card-img">
+                        <img src="${state.image}" alt="${state.name}">
+                    </div>
+                    <div class="state-card-content">
+                        <h3>${state.name}</h3>
+                        <p>${state.description.substring(0, 150)}...</p>
+                        <a href="#" class="btn btn-outline" data-state="${state.name}">
+                            <i class="fas fa-arrow-right"></i> Explore Districts
+                        </a>
+                    </div>
+                `;
+                statesGrid.appendChild(stateCard);
+                
+                // Add click event to the button
+                const btn = stateCard.querySelector('a');
+                btn.addEventListener('click', (e) => {
+                    e.preventDefault();
+                    openDistrictsModal(state);
+                });
+            });
+        }
+        
+        // Open districts modal for a state
+        function openDistrictsModal(state) {
+            currentState = state;
+            modalStateName.textContent = state.name;
+            districtsGrid.innerHTML = '';
+            
+            state.districts.forEach(district => {
+                const districtCard = document.createElement('div');
+                districtCard.className = 'district-card';
+                districtCard.innerHTML = `
+                    <div class="district-card-img">
+                        <img src="${district.image}" alt="${district.name}">
+                    </div>
+                    <div class="district-card-content">
+                        <h4>${district.name}</h4>
+                        <ul class="attractions-list">
+                            ${district.attractions.slice(0, 3).map(attraction => `<li>${attraction}</li>`).join('')}
+                            ${district.attractions.length > 3 ? `<li>+ ${district.attractions.length - 3} more</li>` : ''}
+                        </ul>
+                        <a href="#" class="btn" data-district="${district.name}">
+                            <i class="fas fa-search"></i> Explore
+                        </a>
+                    </div>
+                `;
+                districtsGrid.appendChild(districtCard);
+                
+                // Add click event to the button
+                const btn = districtCard.querySelector('a');
+                btn.addEventListener('click', (e) => {
+                    e.preventDefault();
+                    openDistrictPage(district);
+                });
+            });
+            
+            districtsModal.style.display = 'block';
+            setTimeout(() => {
+                districtsModal.classList.add('show');
+            }, 10);
+        }
+        
+        // Close districts modal
+        function closeDistrictsModal() {
+            districtsModal.classList.remove('show');
+            setTimeout(() => {
+                districtsModal.style.display = 'none';
+            }, 300);
+        }
+        
+        // Open district page
+        function openDistrictPage(district) {
+            currentDistrict = district;
+            
+            // Update URL hash
+            window.location.hash = `district-${district.name.toLowerCase().replace(/\s+/g, '-')}`;
+            
+            // Update district page content
+            districtHeaderImage.src = district.image;
+            districtHeaderImage.alt = district.name;
+            districtName.textContent = district.name;
+            districtTagline.textContent = `Explore the beautiful attractions of ${district.name}`;
+            districtNameAbout.textContent = district.name;
+            districtDescription.textContent = district.description;
+            bestTime.textContent = district.bestTime;
+            famousFor.textContent = district.famousFor;
+            languages.textContent = district.languages;
+            airport.textContent = district.airport;
+            airportDistance.textContent = district.airportDistance;
+            railwayStations.textContent = district.railwayStations;
+            
+            // Render attractions
+            attractionsGrid.innerHTML = '';
+            district.attractionsDetails.forEach(attraction => {
+                const attractionCard = document.createElement('div');
+                attractionCard.className = 'attraction-card';
+                attractionCard.innerHTML = `
+                    <div class="attraction-card-img">
+                        <img src="${attraction.image}" alt="${attraction.name}">
+                    </div>
+                    <div class="attraction-card-content">
+                        <h4>${attraction.name}</h4>
+                        <p>${attraction.description.substring(0, 100)}...</p>
+                        <a href="#" class="learn-more">
+                            Learn More <i class="fas fa-chevron-right"></i>
+                        </a>
+                    </div>
+                `;
+                attractionsGrid.appendChild(attractionCard);
+            });
+            
+            // Render gallery
+            galleryGrid.innerHTML = '';
+            district.gallery.forEach(image => {
+                const galleryItem = document.createElement('div');
+                galleryItem.className = 'gallery-item';
+                galleryItem.innerHTML = `
+                    <img src="${image}" alt="${district.name}">
+                `;
+                galleryGrid.appendChild(galleryItem);
+            });
+            
+            // Show district page and hide others
+            mainPage.style.display = 'none';
+            searchResults.style.display = 'none';
+            districtPage.style.display = 'block';
+            closeDistrictsModal();
+            
+            // Scroll to top
+            window.scrollTo(0, 0);
+        }
+        
+        // Open district page by name (for direct links)
+        function openDistrictPageByName(districtName) {
+            // Find the district in the states data
+            for (const state of statesData) {
+                for (const district of state.districts) {
+                    if (district.name.toLowerCase().replace(/\s+/g, '-') === districtName) {
+                        openDistrictPage(district);
+                        return;
+                    }
+                }
+            }
+            
+            // If not found, show main page
+            mainPage.style.display = 'block';
+            districtPage.style.display = 'none';
+            searchResults.style.display = 'none';
+        }
+        
+        // Back to states from district page
+        function backToStates() {
+            mainPage.style.display = 'block';
+            districtPage.style.display = 'none';
+            searchResults.style.display = 'none';
+            window.location.hash = '';
+            window.scrollTo(0, 0);
+        }
+        
+        // Back to home from search results
+        function backToHome() {
+            mainPage.style.display = 'block';
+            districtPage.style.display = 'none';
+            searchResults.style.display = 'none';
+            window.scrollTo(0, 0);
+        }
+        
+        // Search functionality
+        function performSearch() {
+            const query = searchInput.value.trim().toLowerCase();
+            if (!query) return;
+            
+            searchQuery.textContent = query;
+            searchResultsGrid.innerHTML = '';
+            
+            const results = [];
+            
+            // Search through states and districts
+            statesData.forEach(state => {
+                // Check state name
+                if (state.name.toLowerCase().includes(query)) {
+                    results.push({
+                        type: 'state',
+                        data: state,
+                        match: state.name
+                    });
+                }
+                
+                // Check districts
+                state.districts.forEach(district => {
+                    if (district.name.toLowerCase().includes(query)) {
+                        results.push({
+                            type: 'district',
+                            data: district,
+                            state: state.name,
+                            match: district.name
+                        });
+                    }
+                    
+                    // Check attractions
+                    district.attractions.forEach(attraction => {
+                        if (attraction.toLowerCase().includes(query)) {
+                            results.push({
+                                type: 'attraction',
+                                data: district,
+                                state: state.name,
+                                match: attraction
+                            });
+                        }
+                    });
+                });
+            });
+            
+            // Display results
+            if (results.length > 0) {
+                noResults.style.display = 'none';
+                results.forEach(result => {
+                    const resultCard = document.createElement('div');
+                    resultCard.className = 'state-card';
+                    
+                    let image, title, description, actionText;
+                    
+                    if (result.type === 'state') {
+                        image = result.data.image;
+                        title = result.data.name;
+                        description = result.data.description.substring(0, 150) + '...';
+                        actionText = 'Explore Districts';
+                    } else if (result.type === 'district') {
+                        image = result.data.image;
+                        title = `${result.data.name}, ${result.state}`;
+                        description = result.data.description.substring(0, 150) + '...';
+                        actionText = 'Explore District';
+                    } else { // attraction
+                        image = result.data.image;
+                        title = `${result.match}, ${result.data.name}`;
+                        description = `Visit this attraction in ${result.data.name}, ${result.state}`;
+                        actionText = 'Explore District';
+                    }
+                    
+                    resultCard.innerHTML = `
+                        <div class="state-card-img">
+                            <img src="${image}" alt="${title}">
+                        </div>
+                        <div class="state-card-content">
+                            <h3>${title}</h3>
+                            <p>${description}</p>
+                            <a href="#" class="btn btn-outline" data-result-type="${result.type}" data-state="${result.state || result.data.name}" data-district="${result.data.name}">
+                                <i class="fas fa-arrow-right"></i> ${actionText}
+                            </a>
+                        </div>
+                    `;
+                    searchResultsGrid.appendChild(resultCard);
+                    
+                    // Add click event to the button
+                    const btn = resultCard.querySelector('a');
+                    btn.addEventListener('click', (e) => {
+                        e.preventDefault();
+                        
+                        if (result.type === 'state') {
+                            const state = statesData.find(s => s.name === result.data.name);
+                            if (state) {
+                                openDistrictsModal(state);
+                            }
+                        } else {
+                            // Find the district in the states data
+                            for (const state of statesData) {
+                                if (state.name === result.state || state.name === result.data.name) {
+                                    for (const district of state.districts) {
+                                        if (district.name === result.data.name) {
+                                            openDistrictPage(district);
+                                            return;
+                                        }
+                                    }
+                                }
+                            }
+                        }
+                    });
+                });
+            } else {
+                noResults.style.display = 'block';
+            }
+            
+            // Show search results page
+            mainPage.style.display = 'none';
+            districtPage.style.display = 'none';
+            searchResults.style.display = 'block';
+            window.scrollTo(0, 0);
+        }
+        
+        // Setup event listeners
+        function setupEventListeners() {
+            // Close modal
+            closeModal.addEventListener('click', closeDistrictsModal);
+            
+            // Back buttons
+            backBtn.addEventListener('click', (e) => {
+                e.preventDefault();
+                backToStates();
+            });
+            
+            backFromSearchBtn.addEventListener('click', (e) => {
+                e.preventDefault();
+                backToHome();
+            });
+            
+            exploreAllBtn.addEventListener('click', (e) => {
+                e.preventDefault();
+                backToHome();
+            });
+            
+            // Search button
+            searchBtn.addEventListener('click', (e) => {
+                e.preventDefault();
+                performSearch();
+            });
+            
+            // Search input enter key
+            searchInput.addEventListener('keypress', (e) => {
+                if (e.key === 'Enter') {
+                    e.preventDefault();
+                    performSearch();
+                }
+            });
+            
+            // Navigation links
+            navLinks.forEach(link => {
+                link.addEventListener('click', (e) => {
+                    e.preventDefault();
+                    const page = link.getAttribute('data-page');
+                    
+                    // Set active link
+                    navLinks.forEach(navLink => navLink.classList.remove('active'));
+                    link.classList.add('active');
+                    
+                    // Show the corresponding section
+                    if (page === 'home') {
+                        mainPage.style.display = 'block';
+                        districtPage.style.display = 'none';
+                        searchResults.style.display = 'none';
+                        window.scrollTo(0, 0);
+                    } else if (page === 'states') {
+                        mainPage.style.display = 'block';
+                        districtPage.style.display = 'none';
+                        searchResults.style.display = 'none';
+                        document.getElementById('statesSection').scrollIntoView({ behavior: 'smooth' });
+                    } else if (page === 'about') {
+                        mainPage.style.display = 'block';
+                        districtPage.style.display = 'none';
+                        searchResults.style.display = 'none';
+                        document.getElementById('aboutSection').scrollIntoView({ behavior: 'smooth' });
+                    } else if (page === 'services') {
+                        mainPage.style.display = 'block';
+                        districtPage.style.display = 'none';
+                        searchResults.style.display = 'none';
+                        document.getElementById('servicesSection').scrollIntoView({ behavior: 'smooth' });
+                    } else if (page === 'contact') {
+                        mainPage.style.display = 'block';
+                        districtPage.style.display = 'none';
+                        searchResults.style.display = 'none';
+                        document.getElementById('contactSection').scrollIntoView({ behavior: 'smooth' });
+                    }
+                    
+                    // Close mobile menu if open
+                    navLinksContainer.classList.remove('active');
+                });
+            });
+            
+            // Mobile menu toggle
+            mobileMenuBtn.addEventListener('click', () => {
+                navLinksContainer.classList.toggle('active');
+            });
+            
+            // Close modal when clicking outside
+            districtsModal.addEventListener('click', (e) => {
+                if (e.target === districtsModal) {
+                    closeDistrictsModal();
+                }
+            });
+            
+            // Navbar scroll effect
+            window.addEventListener('scroll', () => {
+                const navbar = document.querySelector('.navbar');
+                if (window.scrollY > 50) {
+                    navbar.classList.add('scrolled');
+                } else {
+                    navbar.classList.remove('scrolled');
+                }
+            });
+            
+            // Contact form submission
+            // Contact form submission
+const contactForm = document.getElementById('contactForm');
+if (contactForm) {
+    contactForm.addEventListener('submit', (e) => {
+        e.preventDefault();
+        
+        // Get form values
+        const name = document.getElementById('name').value;
+        const email = document.getElementById('email').value;
+        const phone = document.getElementById('phone').value;
+        const subject = document.getElementById('subject').value;
+        const message = document.getElementById('message').value;
+
+        // Format the WhatsApp message
+        const whatsappMessage = `*New Contact Form Submission*%0A%0A
+*Name:* ${encodeURIComponent(name)}%0A
+*Email:* ${encodeURIComponent(email)}%0A
+*Phone:* ${encodeURIComponent(phone)}%0A
+*Subject:* ${encodeURIComponent(subject)}%0A
+*Message:* ${encodeURIComponent(message)}`;
+
+        // Your WhatsApp number (with country code, remove '+' if adding it separately)
+        const whatsappNumber = '916374276709'; // India: 91 + 6374276709
+
+        // Create WhatsApp link
+        const whatsappUrl = `https://wa.me/${whatsappNumber}?text=${whatsappMessage}`;
+        
+        // Open WhatsApp in a new tab
+        window.open(whatsappUrl, '_blank');
+        
+        // Reset form and show confirmation
+        contactForm.reset();
+        alert('Thank you for your message! We will contact you soon.');
+    });
+}
+
+            
+            // Hash change event for direct district links
+            window.addEventListener('hashchange', () => {
+                if (window.location.hash) {
+                    const hash = window.location.hash.substring(1);
+                    const parts = hash.split('-');
+                    if (parts.length === 2 && parts[0] === 'district') {
+                        const districtName = parts[1];
+                        openDistrictPageByName(districtName);
+                    }
+                }
+            });
+        }
+        
+        // Initialize the app
+        document.addEventListener('DOMContentLoaded', init);
+    </script>
+</body>
+</html>

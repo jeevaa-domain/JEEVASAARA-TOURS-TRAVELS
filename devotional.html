@@ -1,0 +1,497 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Devotional Tour Packages - Jeevasaara</title>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  <style>
+    :root {
+      --primary: #5d4037;
+      --secondary: #3e2723;
+      --accent: #8d6e63;
+      --light: #efebe9;
+      --dark: #212529;
+      --danger: #e76f51;
+    }
+    
+    body {
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+      line-height: 1.6;
+      color: var(--dark);
+      background-color: #f5f5f5;
+      margin: 0;
+      padding: 0;
+    }
+    
+    .navbar {
+      background: linear-gradient(135deg, var(--secondary), var(--primary));
+      padding: 1rem 2rem;
+      box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+    }
+    
+    .logo {
+      color: white;
+      text-decoration: none;
+      font-weight: 600;
+      font-size: 1.2rem;
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+    }
+    
+    .logo:hover {
+      color: var(--accent);
+    }
+    
+    .section {
+      padding: 4rem 0;
+    }
+    
+    .container {
+      max-width: 1200px;
+      margin: 0 auto;
+      padding: 0 2rem;
+    }
+    
+    .section-title {
+      text-align: center;
+      font-size: 2.5rem;
+      margin-bottom: 3rem;
+      color: var(--secondary);
+      position: relative;
+    }
+    
+    .section-title::after {
+      content: '';
+      display: block;
+      width: 80px;
+      height: 4px;
+      background: var(--accent);
+      margin: 1rem auto;
+      border-radius: 2px;
+    }
+    
+    .temple-card {
+      background: white;
+      border-radius: 10px;
+      box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+      overflow: hidden;
+      margin-bottom: 2.5rem;
+      transition: transform 0.3s ease;
+    }
+    
+    .temple-card:hover {
+      transform: translateY(-5px);
+    }
+    
+    .temple-header {
+      background: linear-gradient(135deg, var(--primary), var(--secondary));
+      color: white;
+      padding: 1.5rem;
+    }
+    
+    .temple-title {
+      margin: 0;
+      font-size: 1.8rem;
+      display: flex;
+      align-items: center;
+      gap: 10px;
+    }
+    
+    .temple-title i {
+      font-size: 1.5rem;
+    }
+    
+    .temple-body {
+      padding: 2rem;
+    }
+    
+    .temple-list {
+      list-style-type: none;
+      padding: 0;
+      column-count: 2;
+      column-gap: 2rem;
+    }
+    
+    .temple-list li {
+      padding: 0.5rem 0;
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      break-inside: avoid;
+    }
+    
+    .temple-list li::before {
+      content: '\f6bb';
+      font-family: 'Font Awesome 6 Free';
+      font-weight: 900;
+      color: var(--primary);
+    }
+    
+    footer {
+      background: var(--secondary);
+      color: white;
+      text-align: center;
+      padding: 3rem 0;
+      margin-top: 3rem;
+    }
+    
+    .footer-content {
+      max-width: 1200px;
+      margin: 0 auto;
+      padding: 0 2rem;
+    }
+    
+    .social-links {
+      margin-top: 1.5rem;
+    }
+    
+    .social-links a {
+      color: var(--accent);
+      margin: 0 12px;
+      font-size: 1.3rem;
+      transition: all 0.3s ease;
+    }
+    
+    .social-links a:hover {
+      color: white;
+      transform: translateY(-3px);
+    }
+    
+    .copyright {
+      margin-top: 1.5rem;
+      opacity: 0.8;
+    }
+    
+    @media (max-width: 768px) {
+      .section-title {
+        font-size: 2rem;
+      }
+      
+      .temple-list {
+        column-count: 1;
+      }
+      
+      .temple-title {
+        font-size: 1.5rem;
+      }
+    }
+  </style>
+</head>
+<body>
+  <nav class="navbar">
+    <a href="hi.html" class="logo">
+      <i class="fas fa-arrow-left"></i> Back to Home
+    </a>
+  </nav>
+
+  <section class="section">
+    <div class="container">
+      <h1 class="section-title">Devotional Tour Packages</h1>
+
+      <!-- Madurai -->
+      <div class="temple-card">
+        <div class="temple-header">
+          <h2 class="temple-title">
+            <i class="fas fa-om"></i> Madurai
+          </h2>
+        </div>
+        
+        <div class="temple-body">
+          <ul class="temple-list">
+            <li>Meenakshi Amman Kovil</li>
+            <li>Ayiram Kaal Mandapam</li>
+            <li>Thirumalai Nayakar Mahal</li>
+            <li>Alagar Kovil</li>
+            <li>Thiruppurankundram</li>
+            <li>Teppakulam</li>
+            <li>Yanai Malai</li>
+            <li>Thirumahoor Kalamega Perumal Temple</li>
+            <li>Koodalazhagar Temple</li>
+            <li>Srinivasa Perumal Temple</li>
+          </ul>
+        </div>
+      </div>
+
+      <!-- Rameswaram -->
+      <div class="temple-card">
+        <div class="temple-header">
+          <h2 class="temple-title">
+            <i class="fas fa-om"></i> Rameswaram
+          </h2>
+        </div>
+        
+        <div class="temple-body">
+          <ul class="temple-list">
+            <li>Ramanathaswamy Temple</li>
+            <li>Agni Theertham</li>
+            <li>Pamban Bridge</li>
+            <li>Panchamukhi Hanuman Temple</li>
+            <li>Dr. A. P. J. Abdul Kalam Memorial</li>
+            <li>Gandhamadhana Parvatham (Ramar Patham)</li>
+            <li>Dhanushkodi Beach</li>
+            <li>Kothandaramaswamy Temple</li>
+          </ul>
+        </div>
+      </div>
+
+      <!-- Kanyakumari -->
+      <div class="temple-card">
+        <div class="temple-header">
+          <h2 class="temple-title">
+            <i class="fas fa-om"></i> Kanyakumari
+          </h2>
+        </div>
+        
+        <div class="temple-body">
+          <ul class="temple-list">
+            <li>Vivekananda Rock Memorial</li>
+            <li>Thiruvalluvar Statue</li>
+            <li>Kanyakumari Beach (Sunrise & Sunset Point)</li>
+            <li>Kumari Amman Temple</li>
+            <li>Gandhi Memorial Mandapam</li>
+            <li>Bhagavathy Amman Temple</li>
+            <li>Triveni Sangam (Meeting Point of 3 Seas)</li>
+            <li>Suchindram Thanumalayan Temple</li>
+            <li>Vattakottai Fort (Seaside Fort with Views)</li>
+          </ul>
+        </div>
+      </div>
+
+      <!-- Mahabalipuram -->
+      <div class="temple-card">
+        <div class="temple-header">
+          <h2 class="temple-title">
+            <i class="fas fa-om"></i> Mahabalipuram
+          </h2>
+        </div>
+        
+        <div class="temple-body">
+          <ul class="temple-list">
+            <li>Shore Temple</li>
+            <li>Arjuna's Penance</li>
+            <li>Pancha Rathas</li>
+            <li>Krishna's Butter Ball</li>
+            <li>Mahabalipuram Beach</li>
+          </ul>
+        </div>
+      </div>
+
+      <!-- Kanchipuram -->
+      <div class="temple-card">
+        <div class="temple-header">
+          <h2 class="temple-title">
+            <i class="fas fa-om"></i> Kanchipuram
+          </h2>
+        </div>
+        
+        <div class="temple-body">
+          <ul class="temple-list">
+            <li>Ekambareswarar Temple</li>
+            <li>Kailasanathar Temple</li>
+            <li>Kamakshi Amman Temple</li>
+            <li>Varadaraja Perumal Temple</li>
+            <li>Ulagalantha Perumal Temple</li>
+            <li>Vaikunta Perumal Temple</li>
+            <li>Kanchi Kudil (Heritage House)</li>
+            <li>Silk House</li>
+          </ul>
+        </div>
+      </div>
+
+      <!-- Chennai -->
+      <div class="temple-card">
+        <div class="temple-header">
+          <h2 class="temple-title">
+            <i class="fas fa-om"></i> Chennai
+          </h2>
+        </div>
+        
+        <div class="temple-body">
+          <ul class="temple-list">
+            <li>Marina Beach</li>
+            <li>Kapaleeshwarar Temple</li>
+            <li>Fort St. George</li>
+            <li>Government Museum (Egmore)</li>
+            <li>San Thome Basilica</li>
+            <li>Guindy National Park</li>
+            <li>Elliot's Beach (Besant Nagar Beach)</li>
+          </ul>
+        </div>
+      </div>
+
+      <!-- Thanjavur -->
+      <div class="temple-card">
+        <div class="temple-header">
+          <h2 class="temple-title">
+            <i class="fas fa-om"></i> Thanjavur
+          </h2>
+        </div>
+        
+        <div class="temple-body">
+          <ul class="temple-list">
+            <li>Brihadeeswarar Temple (Big Temple)</li>
+            <li>Thanjavur Maratha Palace</li>
+            <li>Art Gallery (within Palace Complex)</li>
+            <li>Rajarajan Manimandapam</li>
+            <li>Punnainallur Mariamman Temple</li>
+          </ul>
+        </div>
+      </div>
+
+      <!-- Gangaikonda Cholapuram -->
+      <div class="temple-card">
+        <div class="temple-header">
+          <h2 class="temple-title">
+            <i class="fas fa-om"></i> Gangaikonda Cholapuram
+          </h2>
+        </div>
+        
+        <div class="temple-body">
+          <ul class="temple-list">
+            <li>Brihadisvara Temple</li>
+            <li>Royal Palace Ruins</li>
+            <li>Kalinga Sculptures (Chengamedu)</li>
+          </ul>
+        </div>
+      </div>
+
+      <!-- Tiruchirapalli -->
+      <div class="temple-card">
+        <div class="temple-header">
+          <h2 class="temple-title">
+            <i class="fas fa-om"></i> Tiruchirapalli
+          </h2>
+        </div>
+        
+        <div class="temple-body">
+          <ul class="temple-list">
+            <li>Sri Ranganathaswamy Temple (Srirangam)</li>
+            <li>Rockfort Temple (Ucchi Pillayar Temple)</li>
+            <li>Jambukeswarar Temple (Thiruvanaikaval)</li>
+            <li>St. Joseph's Church</li>
+            <li>Kallanai Dam (Grand Anicut)</li>
+            <li>Virali Malai Temple</li>
+          </ul>
+        </div>
+      </div>
+
+      <!-- Chidambaram -->
+      <div class="temple-card">
+        <div class="temple-header">
+          <h2 class="temple-title">
+            <i class="fas fa-om"></i> Chidambaram
+          </h2>
+        </div>
+        
+        <div class="temple-body">
+          <ul class="temple-list">
+            <li>Nataraja Temple (Thillai Natarajar Kovil)</li>
+            <li>Thillai Kali Amman Temple</li>
+            <li>Pichavaram Mangrove Forest</li>
+            <li>Annamalai University & Art Gallery</li>
+            <li>Chidambaram Backwater</li>
+          </ul>
+        </div>
+      </div>
+
+      <!-- Kumbakonam -->
+      <div class="temple-card">
+        <div class="temple-header">
+          <h2 class="temple-title">
+            <i class="fas fa-om"></i> Kumbakonam
+          </h2>
+        </div>
+        
+        <div class="temple-body">
+          <ul class="temple-list">
+            <li>Adi Kumbeswarar Temple</li>
+            <li>Mahamaham Tank</li>
+            <li>Airavatesvara Temple (Darasuram) – UNESCO World Heritage Site</li>
+            <li>Ramaswamy Temple</li>
+          </ul>
+        </div>
+      </div>
+
+      <!-- Tuticorin (Thuthukudi) -->
+      <div class="temple-card">
+        <div class="temple-header">
+          <h2 class="temple-title">
+            <i class="fas fa-om"></i> Tuticorin (Thuthukudi)
+          </h2>
+        </div>
+        
+        <div class="temple-body">
+          <ul class="temple-list">
+            <li>Harbour Beach</li>
+            <li>Ettayapuram Palace</li>
+            <li>Thiruchendur Murugan Temple</li>
+            <li>Kazhugumalai Rock-Cut Temple & Jain Beds</li>
+            <li>Manapad Church (Holy Cross Church)</li>
+            <li>Kattabomman Memorial Fort</li>
+          </ul>
+        </div>
+      </div>
+
+      <!-- Vellore -->
+      <div class="temple-card">
+        <div class="temple-header">
+          <h2 class="temple-title">
+            <i class="fas fa-om"></i> Vellore
+          </h2>
+        </div>
+        
+        <div class="temple-body">
+          <ul class="temple-list">
+            <li>Vellore Fort</li>
+            <li>Jalakandeswarar Temple (Inside Vellore Fort)</li>
+            <li>Sripuram Golden Temple</li>
+            <li>Amirthi Zoological Park</li>
+          </ul>
+        </div>
+      </div>
+
+      <!-- Thiruvannamalai -->
+      <div class="temple-card">
+        <div class="temple-header">
+          <h2 class="temple-title">
+            <i class="fas fa-om"></i> Thiruvannamalai
+          </h2>
+        </div>
+        
+        <div class="temple-body">
+          <ul class="temple-list">
+            <li>Arunachaleswarar Temple</li>
+            <li>Ramana Maharshi Ashram</li>
+            <li>Skandashramam</li>
+            <li>Virupaksha Cave</li>
+            <li>Girivalam Path (Hill Circumambulation Route)</li>
+          </ul>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <footer>
+    <div class="footer-content">
+      <div class="social-links">
+        <a href="https://www.facebook.com/JeevasaaraTourism/" target="_blank">
+          <i class="fab fa-facebook-f"></i>
+        </a>
+        <a href="https://wa.me/message/NN6JUPEZV6IXJ1" target="_blank">
+          <i class="fab fa-whatsapp"></i>
+        </a>
+        <a href="https://www.instagram.com/jeevasaara_cabss?igsh=aTNiNmlrOTAycnE4" target="_blank">
+          <i class="fab fa-instagram"></i>
+        </a>
+        <a href="https://www.youtube.com/@vjeevasaracabs9786" target="_blank">
+          <i class="fab fa-youtube"></i>
+        </a>
+      </div>
+      <p class="copyright">&copy; 2023 Jeevasaara Tours. All Rights Reserved.</p>
+    </div>
+  </footer>
+</body>
+</html>

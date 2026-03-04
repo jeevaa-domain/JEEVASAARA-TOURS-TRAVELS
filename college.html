@@ -1,0 +1,536 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>College Tours Tamil Nadu - Jeevasaara</title>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  <style>
+    :root {
+      --primary: #2a9d8f;
+      --secondary: #264653;
+      --accent: #e9c46a;
+      --light: #f8f9fa;
+      --dark: #212529;
+      --danger: #e76f51;
+    }
+    
+    body {
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+      line-height: 1.6;
+      color: var(--dark);
+      background-color: #f5f5f5;
+      margin: 0;
+      padding: 0;
+    }
+    
+    .navbar {
+      background: linear-gradient(135deg, var(--secondary), var(--primary));
+      padding: 1rem 2rem;
+      box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+    }
+    
+    .logo {
+      color: white;
+      text-decoration: none;
+      font-weight: 600;
+      font-size: 1.2rem;
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+    }
+    
+    .logo:hover {
+      color: var(--accent);
+    }
+    
+    .section {
+      padding: 4rem 0;
+    }
+    
+    .container {
+      max-width: 1200px;
+      margin: 0 auto;
+      padding: 0 2rem;
+    }
+    
+    .section-title {
+      text-align: center;
+      font-size: 2.5rem;
+      margin-bottom: 3rem;
+      color: var(--secondary);
+      position: relative;
+    }
+    
+    .section-title::after {
+      content: '';
+      display: block;
+      width: 80px;
+      height: 4px;
+      background: var(--accent);
+      margin: 1rem auto;
+      border-radius: 2px;
+    }
+    
+    .package-card {
+      background: white;
+      border-radius: 10px;
+      box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+      overflow: hidden;
+      margin-bottom: 2.5rem;
+      transition: transform 0.3s ease;
+    }
+    
+    .package-card:hover {
+      transform: translateY(-5px);
+    }
+    
+    .package-header {
+      background: linear-gradient(135deg, var(--primary), var(--secondary));
+      color: white;
+      padding: 1.5rem;
+    }
+    
+    .package-title {
+      margin: 0;
+      font-size: 1.8rem;
+    }
+    
+    .package-location {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      margin-top: 0.5rem;
+      opacity: 0.9;
+    }
+    
+    .package-body {
+      padding: 2rem;
+    }
+    
+    .day-plan {
+      margin-bottom: 1.5rem;
+    }
+    
+    .day-title {
+      color: var(--primary);
+      font-weight: 600;
+      margin-bottom: 0.5rem;
+      display: flex;
+      align-items: center;
+      gap: 8px;
+    }
+    
+    .inclusion-section {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 2rem;
+      margin-top: 2rem;
+    }
+    
+    .inclusion-box {
+      flex: 1;
+      min-width: 250px;
+      background: var(--light);
+      padding: 1.5rem;
+      border-radius: 8px;
+    }
+    
+    .inclusion-title {
+      color: var(--secondary);
+      margin-top: 0;
+      padding-bottom: 0.5rem;
+      border-bottom: 2px solid var(--accent);
+    }
+    
+    .inclusion-list {
+      list-style-type: none;
+      padding: 0;
+    }
+    
+    .inclusion-list li {
+      padding: 0.5rem 0;
+      display: flex;
+      align-items: center;
+      gap: 8px;
+    }
+    
+    .inclusion-list li::before {
+      content: '\f00c';
+      font-family: 'Font Awesome 6 Free';
+      font-weight: 900;
+      color: var(--primary);
+    }
+    
+    .exclusion-list li::before {
+      content: '\f00d';
+      color: var(--danger);
+    }
+    
+    .special-notes {
+      background-color: #fff8e1;
+      padding: 1rem;
+      border-left: 4px solid var(--accent);
+      margin-top: 1.5rem;
+      border-radius: 0 4px 4px 0;
+    }
+    
+    footer {
+      background: var(--secondary);
+      color: white;
+      text-align: center;
+      padding: 3rem 0;
+      margin-top: 3rem;
+    }
+    
+    .footer-content {
+      max-width: 1200px;
+      margin: 0 auto;
+      padding: 0 2rem;
+    }
+    
+    .social-links {
+      margin-top: 1.5rem;
+    }
+    
+    .social-links a {
+      color: var(--accent);
+      margin: 0 12px;
+      font-size: 1.3rem;
+      transition: all 0.3s ease;
+    }
+    
+    .social-links a:hover {
+      color: white;
+      transform: translateY(-3px);
+    }
+    
+    .copyright {
+      margin-top: 1.5rem;
+      opacity: 0.8;
+    }
+    
+    @media (max-width: 768px) {
+      .section-title {
+        font-size: 2rem;
+      }
+      
+      .inclusion-section {
+        flex-direction: column;
+      }
+      
+      .package-title {
+        font-size: 1.5rem;
+      }
+    }
+  </style>
+</head>
+<body>
+  <nav class="navbar">
+    <a href="hi.html" class="logo">
+      <i class="fas fa-arrow-left"></i> Back to Home
+    </a>
+  </nav>
+
+  <section class="section">
+    <div class="container">
+      <h1 class="section-title">College Educational Tours - Tamil Nadu</h1>
+
+      <!-- 3 Days Packages -->
+      <h2 class="section-title" style="margin-top: 2rem; font-size: 2rem;">3 Days Educational Tours</h2>
+
+      <!-- Chennai Industrial & Cultural Tour -->
+      <div class="package-card">
+        <div class="package-header">
+          <h2 class="package-title">Chennai Industrial & Cultural Tour</h2>
+          <div class="package-location">
+            <i class="fas fa-map-marker-alt"></i>
+            <span>CHENNAI - JST (CT1)</span>
+          </div>
+        </div>
+        
+        <div class="package-body">
+          <div class="day-plan">
+            <h3 class="day-title">
+              <i class="far fa-sun"></i> DAY 1
+            </h3>
+            <p>Departure from your college. Arrival in Chennai. Visit TIDEL Park (IT Industry), Chennai Port Trust, and Fort St. George Museum. Evening visit to Marina Beach. Check-in to accommodation.</p>
+          </div>
+          
+          <div class="day-plan">
+            <h3 class="day-title">
+              <i class="far fa-sun"></i> DAY 2
+            </h3>
+            <p>Full day industrial visits: Hyundai Motors Plant, CPCL Refinery, and IIT Madras Research Park. Evening visit to DakshinaChitra cultural center.</p>
+          </div>
+          
+          <div class="day-plan">
+            <h3 class="day-title">
+              <i class="far fa-sun"></i> DAY 3
+            </h3>
+            <p>Visit Mahabalipuram UNESCO Heritage Site (Shore Temple, Five Rathas). Return to college with industrial exposure and cultural insights.</p>
+          </div>
+          
+          <div class="inclusion-section">
+            <div class="inclusion-box">
+              <h4 class="inclusion-title">Package Inclusions</h4>
+              <ul class="inclusion-list">
+                <li>AC transportation throughout the tour</li>
+                <li>Accommodation on quad sharing basis</li>
+                <li>Breakfast and dinner (veg)</li>
+                <li>All entry fees for industrial visits</li>
+                <li>Tour coordinator from Jeevasaara</li>
+              </ul>
+            </div>
+            
+            <div class="inclusion-box">
+              <h4 class="inclusion-title">Package Exclusions</h4>
+              <ul class="inclusion-list exclusion-list">
+                <li>Lunch during the tour</li>
+                <li>Personal expenses</li>
+                <li>Any additional activities not mentioned</li>
+              </ul>
+            </div>
+          </div>
+          
+          <div class="special-notes">
+            <p><strong>Educational Value:</strong> Exposure to IT, automotive, petroleum industries combined with cultural heritage sites. Ideal for Engineering and Business students.</p>
+          </div>
+        </div>
+      </div>
+
+      <!-- Coimbatore Textile & Engineering Tour -->
+      <div class="package-card">
+        <div class="package-header">
+          <h2 class="package-title">Coimbatore Textile & Engineering Tour</h2>
+          <div class="package-location">
+            <i class="fas fa-map-marker-alt"></i>
+            <span>COIMBATORE - JST (CT2)</span>
+          </div>
+        </div>
+        
+        <div class="package-body">
+          <div class="day-plan">
+            <h3 class="day-title">
+              <i class="far fa-sun"></i> DAY 1
+            </h3>
+            <p>Departure from college. Visit Lakshmi Machine Works (LMW), textile machinery manufacturer. Afternoon visit to PSG Tech Industrial Visit Center. Check-in to accommodation.</p>
+          </div>
+          
+          <div class="day-plan">
+            <h3 class="day-title">
+              <i class="far fa-sun"></i> DAY 2
+            </h3>
+            <p>Full day textile industry visits: Premier Mills, Sri Kannapiran Mills. Evening visit to Kovai Kondattam amusement park for relaxation.</p>
+          </div>
+          
+          <div class="day-plan">
+            <h3 class="day-title">
+              <i class="far fa-sun"></i> DAY 3
+            </h3>
+            <p>Visit Marudhamalai Temple and Isha Yoga Center. Return to college with textile and engineering industry insights.</p>
+          </div>
+          
+          <div class="inclusion-section">
+            <div class="inclusion-box">
+              <h4 class="inclusion-title">Package Inclusions</h4>
+              <ul class="inclusion-list">
+                <li>Non-AC transportation</li>
+                <li>Hostel-style accommodation</li>
+                <li>Breakfast and dinner</li>
+                <li>All industrial visit permissions</li>
+                <li>Basic first aid kit</li>
+              </ul>
+            </div>
+            
+            <div class="inclusion-box">
+              <h4 class="inclusion-title">Package Exclusions</h4>
+              <ul class="inclusion-list exclusion-list">
+                <li>Entry fees to amusement park</li>
+                <li>Camera fees at industries</li>
+                <li>Personal shopping expenses</li>
+              </ul>
+            </div>
+          </div>
+          
+          <div class="special-notes">
+            <p><strong>Educational Value:</strong> Comprehensive understanding of textile manufacturing process from spinning to finished product. Ideal for Textile, Mechanical and Production Engineering students.</p>
+          </div>
+        </div>
+      </div>
+
+      <!-- 5 Days Packages -->
+      <h2 class="section-title" style="margin-top: 4rem;">5 Days Comprehensive Tours</h2>
+
+      <!-- Tamil Nadu Industrial Circuit -->
+      <div class="package-card">
+        <div class="package-header">
+          <h2 class="package-title">Tamil Nadu Industrial Circuit</h2>
+          <div class="package-location">
+            <i class="fas fa-map-marker-alt"></i>
+            <span>MULTI-CITY - JST (TN1)</span>
+          </div>
+        </div>
+        
+        <div class="package-body">
+          <div class="day-plan">
+            <h3 class="day-title">
+              <i class="far fa-sun"></i> DAY 1
+            </h3>
+            <p>Departure from college. Arrival in Chennai. Visit TIDEL Park and Chennai Port. Evening briefing session. Accommodation in Chennai.</p>
+          </div>
+          
+          <div class="day-plan">
+            <h3 class="day-title">
+              <i class="far fa-sun"></i> DAY 2
+            </h3>
+            <p>Travel to Sriperumbudur. Visit Hyundai Motors plant and Foxconn facility. Proceed to Pondicherry. Accommodation in Pondicherry.</p>
+          </div>
+          
+          <div class="day-plan">
+            <h3 class="day-title">
+              <i class="far fa-sun"></i> DAY 3
+            </h3>
+            <p>Visit Auroville and Pondicherry Port. Travel to Trichy. Visit BHEL Trichy. Accommodation in Trichy.</p>
+          </div>
+          
+          <div class="day-plan">
+            <h3 class="day-title">
+              <i class="far fa-sun"></i> DAY 4
+            </h3>
+            <p>Travel to Coimbatore. Visit LMW and textile mills. Accommodation in Coimbatore.</p>
+          </div>
+          
+          <div class="day-plan">
+            <h3 class="day-title">
+              <i class="far fa-sun"></i> DAY 5
+            </h3>
+            <p>Visit Isha Foundation. Return to college with comprehensive industrial exposure across Tamil Nadu.</p>
+          </div>
+          
+          <div class="inclusion-section">
+            <div class="inclusion-box">
+              <h4 class="inclusion-title">Package Inclusions</h4>
+              <ul class="inclusion-list">
+                <li>AC transportation throughout</li>
+                <li>Accommodation on triple sharing</li>
+                <li>All meals (veg)</li>
+                <li>All industrial visit permissions</li>
+                <li>Tour coordinator throughout</li>
+              </ul>
+            </div>
+            
+            <div class="inclusion-box">
+              <h4 class="inclusion-title">Package Exclusions</h4>
+              <ul class="inclusion-list exclusion-list">
+                <li>Entry fees to non-industrial sites</li>
+                <li>Personal expenses</li>
+                <li>Any additional activities</li>
+              </ul>
+            </div>
+          </div>
+          
+          <div class="special-notes">
+            <p><strong>Educational Value:</strong> Comprehensive exposure to diverse industries across Tamil Nadu including IT, automotive, heavy engineering and textiles. Ideal for all engineering disciplines.</p>
+          </div>
+        </div>
+      </div>
+
+      <!-- Heritage & Technology Tour -->
+      <div class="package-card">
+        <div class="package-header">
+          <h2 class="package-title">Heritage & Technology Tour</h2>
+          <div class="package-location">
+            <i class="fas fa-map-marker-alt"></i>
+            <span>MULTI-CITY - JST (HT1)</span>
+          </div>
+        </div>
+        
+        <div class="package-body">
+          <div class="day-plan">
+            <h3 class="day-title">
+              <i class="far fa-sun"></i> DAY 1
+            </h3>
+            <p>Departure from college. Arrival in Thanjavur. Visit Brihadeeswarar Temple (UNESCO site) and Thanjavur Palace. Accommodation in Thanjavur.</p>
+          </div>
+          
+          <div class="day-plan">
+            <h3 class="day-title">
+              <i class="far fa-sun"></i> DAY 2
+            </h3>
+            <p>Travel to Trichy. Visit BHEL and Hi-Tech Parks. Rock Fort Temple visit. Accommodation in Trichy.</p>
+          </div>
+          
+          <div class="day-plan">
+            <h3 class="day-title">
+              <i class="far fa-sun"></i> DAY 3
+            </h3>
+            <p>Travel to Madurai. Visit Meenakshi Temple and Heritage Walk. Accommodation in Madurai.</p>
+          </div>
+          
+          <div class="day-plan">
+            <h3 class="day-title">
+              <i class="far fa-sun"></i> DAY 4
+            </h3>
+            <p>Visit Madurai IT Park and American College. Evening visit to Gandhi Museum. Accommodation in Madurai.</p>
+          </div>
+          
+          <div class="day-plan">
+            <h3 class="day-title">
+              <i class="far fa-sun"></i> DAY 5
+            </h3>
+            <p>Return journey with stops at Chettinad mansions. Arrival at college with rich cultural and technological insights.</p>
+          </div>
+          
+          <div class="inclusion-section">
+            <div class="inclusion-box">
+              <h4 class="inclusion-title">Package Inclusions</h4>
+              <ul class="inclusion-list">
+                <li>AC transportation</li>
+                <li>Accommodation on quad sharing</li>
+                <li>Breakfast and dinner</li>
+                <li>All entry fees to heritage sites</li>
+                <li>Local guide at heritage sites</li>
+              </ul>
+            </div>
+            
+            <div class="inclusion-box">
+              <h4 class="inclusion-title">Package Exclusions</h4>
+              <ul class="inclusion-list exclusion-list">
+                <li>Lunch during the tour</li>
+                <li>Camera fees at monuments</li>
+                <li>Personal shopping expenses</li>
+              </ul>
+            </div>
+          </div>
+          
+          <div class="special-notes">
+            <p><strong>Educational Value:</strong> Unique combination of Tamil Nadu's rich heritage with modern technological developments. Ideal for Architecture, History and IT students.</p>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <footer>
+    <div class="footer-content">
+      <div class="social-links">
+        <a href="https://www.facebook.com/JeevasaaraTourism/" target="_blank">
+          <i class="fab fa-facebook-f"></i>
+        </a>
+        <a href="https://wa.me/message/NN6JUPEZV6IXJ1" target="_blank">
+          <i class="fab fa-whatsapp"></i>
+        </a>
+        <a href="https://www.instagram.com/jeevasaara_cabss?igsh=aTNiNmlrOTAycnE4" target="_blank">
+          <i class="fab fa-instagram"></i>
+        </a>
+        <a href="https://www.youtube.com/@vjeevasaracabs9786" target="_blank">
+          <i class="fab fa-youtube"></i>
+        </a>
+      </div>
+      <p class="copyright">&copy; 2025 Jeevasaara Educational Tours. All Rights Reserved.</p>
+    </div>
+  </footer>
+</body>
+</html>
